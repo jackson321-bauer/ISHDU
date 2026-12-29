@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Models — ISHDU</title>
+<meta name="description" content="The model catalogue: three base models and all of their declared finetunes, served in native BF16 precision.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page">
+
+<header class="site-head">
+  <a class="wordmark" href="index.html">ISHDU</a>
+  <nav class="main">
+    <a href="models.html" aria-current="page">Models</a>
+    <a href="pricing.html">Pricing</a>
+    <a href="data-policy.html">Data policy</a>
+    <a href="technology.html">Technology</a>
+    <a href="imprint.html">Imprint</a>
+  </nav>
+</header>
+
+<main>
+  <h1>Models</h1>
+
+  <p class="lede">Three base models, and every finetune that declares them as its
+  base. All models are served in native BF16 precision, exactly as delivered by
+  the authors. No quantization.</p>
+
+  <p>The finetune counts come from the <code>base_model</code> declarations on
+  Hugging Face, counted and verified by us on 28 December 2026. Each finetune
+  keeps its own license; the license is shown on the model pages.</p>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Model</th>
+        <th class="num">Parameters</th>
+        <th class="num">Size in BF16</th>
+        <th class="num">Declared finetunes</th>
+        <th>License</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a href="models/qwen3-4b.html">Qwen3-4B</a></td>
+        <td class="num">4.02 billion</td>
+        <td class="num">8.04 GB</td>
+        <td class="num">1,523</td>
+        <td>Apache-2.0</td>
+      </tr>
+      <tr>
+        <td><a href="models/phi-3-mini-4k-instruct.html">Phi-3-mini-4k-instruct</a></td>
+        <td class="num">3.82 billion</td>
+        <td class="num">7.64 GB</td>
+        <td class="num">1,124</td>
+        <td>MIT</td>
+      </tr>
+      <tr>
+        <td><a href="models/gemma-3-4b-it.html">Gemma-3-4B-it</a></td>
+        <td class="num">4.30 billion</td>
+        <td class="num">8.60 GB</td>
+        <td class="num">906</td>
+        <td>Gemma</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p>That is 3,553 declared finetunes on the first three base models alone. The
+  catalogue grows by graphics-card class: every class is counted, verified, and
+  added with all of its finetunes. Models up to 80 GB in BF16 are part of the
+  programme.</p>
+
+  <div class="hash-note">
+    <p><strong>Verify it yourself.</strong> We publish the SHA-256 of every model
+    we serve. Download the official artifact from the author and compare the
+    hash — the model you get from us is the model the author published.</p>
+    <p>Token-exact: send the reference request to our endpoint and to your own
+    copy of the model — the hash of the generated token sequence is
+    identical.</p>
+  </div>
+</main>
+
+<footer class="site-foot">
+  <nav>
+    <a href="models.html">Models</a>
+    <a href="pricing.html">Pricing</a>
+    <a href="data-policy.html">Data policy</a>
+    <a href="technology.html">Technology</a>
+    <a href="imprint.html">Imprint</a>
+  </nav>
+  <p>ISHDU — inference. Contact: info@zerr-remote.de</p>
+</footer>
+
+</div>
+</body>
+</html>

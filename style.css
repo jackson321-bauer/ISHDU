@@ -1,0 +1,147 @@
+/* ISHDU — inference
+   One column, one typeface, one accent. Light and dark follow the system. */
+
+:root {
+  --paper: #ffffff;
+  --ink: #191b1e;
+  --grey: #5a5e63;
+  --line: #e3e3df;
+  --accent: #a93418;
+  --accent-ink: #a93418;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #141518;
+    --ink: #e9e9e6;
+    --grey: #9ba0a3;
+    --line: #2b2e33;
+    --accent: #de6b4a;
+    --accent-ink: #e88a6d;
+  }
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "IBM Plex Sans", "Helvetica Neue", Arial, system-ui, sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.55;
+}
+
+.page {
+  max-width: 46rem;
+  margin: 0 auto;
+  padding: 0 1.25rem 4rem;
+}
+
+a { color: var(--accent-ink); text-decoration: underline; text-underline-offset: 0.15em; }
+a:hover { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+/* Header */
+.site-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem 2rem;
+  padding: 1.4rem 0 1.1rem;
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 2.6rem;
+}
+.wordmark {
+  font-weight: 700;
+  font-size: 1.15rem;
+  color: var(--ink);
+  text-decoration: none;
+  letter-spacing: -0.01em;
+}
+.wordmark:hover { text-decoration: none; }
+nav.main { display: flex; flex-wrap: wrap; gap: 0.4rem 1.3rem; }
+nav.main a { color: var(--ink); text-decoration: none; font-size: 0.98rem; }
+nav.main a:hover { text-decoration: underline; text-underline-offset: 0.15em; }
+nav.main a[aria-current="page"] { color: var(--accent-ink); font-weight: 600; }
+
+/* Type */
+h1 {
+  font-size: 2rem;
+  line-height: 1.2;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  margin: 0 0 1rem;
+}
+h2 {
+  font-size: 1.3rem;
+  line-height: 1.3;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  margin: 2.6rem 0 0.7rem;
+}
+h3 { font-size: 1.08rem; font-weight: 600; margin: 1.8rem 0 0.4rem; }
+p { margin: 0 0 1rem; max-width: 42rem; }
+.lede { font-size: 1.16rem; line-height: 1.5; max-width: 40rem; }
+.small { font-size: 0.92rem; color: var(--grey); }
+ul.plain { margin: 0 0 1rem; padding-left: 1.2rem; }
+ul.plain li { margin-bottom: 0.35rem; }
+
+/* The one accent element: a short oxide-red rule under the opening claim. */
+.stamp { width: 3.2rem; height: 4px; background: var(--accent); margin: 0 0 1.6rem; }
+
+/* Spec and data tables */
+table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 1rem 0 1.6rem;
+  font-size: 0.98rem;
+}
+caption { text-align: left; font-weight: 600; padding-bottom: 0.5rem; }
+th, td {
+  text-align: left;
+  vertical-align: top;
+  padding: 0.45rem 1rem 0.45rem 0;
+}
+thead th { border-bottom: 2px solid var(--ink); font-weight: 600; }
+tbody th { font-weight: 600; white-space: nowrap; }
+tbody td { border-bottom: 1px solid var(--line); }
+table.spec tbody th { color: var(--grey); font-weight: 500; width: 12rem; }
+table.spec tbody td { border-bottom: 1px solid var(--line); }
+.num { text-align: right; font-variant-numeric: tabular-nums; }
+td.num, th.num { text-align: right; }
+
+code, .mono {
+  font-family: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  font-size: 0.92em;
+}
+
+.hash-note {
+  border: 1px solid var(--line);
+  padding: 1rem 1.2rem;
+  margin: 1.6rem 0;
+}
+.hash-note p { margin: 0; }
+
+.finetunes { font-size: 0.93rem; }
+.finetunes td:first-child { word-break: break-all; }
+
+/* Footer */
+.site-foot {
+  border-top: 1px solid var(--line);
+  margin-top: 3.5rem;
+  padding-top: 1.2rem;
+  font-size: 0.92rem;
+  color: var(--grey);
+}
+.site-foot nav { display: flex; flex-wrap: wrap; gap: 0.4rem 1.3rem; margin-bottom: 0.6rem; }
+.site-foot a { color: var(--grey); }
+
+@media (max-width: 34rem) {
+  h1 { font-size: 1.65rem; }
+  table.spec tbody th { width: auto; white-space: normal; }
+  th, td { padding-right: 0.6rem; }
+}

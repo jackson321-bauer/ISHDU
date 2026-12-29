@@ -1,0 +1,1000 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gemma-3-4B-it — ISHDU</title>
+<meta name="description" content="Gemma-3-4B-it and its 906 declared finetunes, served in native BF16 precision.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="page">
+
+<header class="site-head">
+  <a class="wordmark" href="../index.html">ISHDU</a>
+  <nav class="main">
+    <a href="../models.html" aria-current="page">Models</a>
+    <a href="../pricing.html">Pricing</a>
+    <a href="../data-policy.html">Data policy</a>
+    <a href="../technology.html">Technology</a>
+    <a href="../imprint.html">Imprint</a>
+  </nav>
+</header>
+
+<main>
+
+  <h1>Gemma-3-4B-it</h1>
+
+  <table class="spec">
+    <tbody>
+      <tr><th>Hugging Face ID</th><td><a href="https://huggingface.co/google/gemma-3-4b-it"><code>google/gemma-3-4b-it</code></a></td></tr>
+      <tr><th>Parameters</th><td>4.30 billion</td></tr>
+      <tr><th>Size in BF16</th><td>8.60 GB, as delivered by the author</td></tr>
+      <tr><th>Context length</th><td>131,072 tokens</td></tr>
+      <tr><th>License</th><td>Gemma</td></tr>
+      <tr><th>Declared finetunes</th><td>906</td></tr>
+    </tbody>
+  </table>
+
+  <p>Google's instruction-tuned 4-billion-parameter model. It is the anchor
+  model of our first graphics-card class. We serve the original release in
+  BF16 — the same file Google published, checked by hash.</p>
+
+  <p>Single-request speed on the entry card (RTX A5000): 83.3 tokens per
+  second. That is a <strong>computed</strong> value, derived from the card's
+  memory bandwidth and the model's size in memory — not a measurement. Our own
+  measured figures will replace it once the card is benchmarked.</p>
+
+  <h2>Benchmarks</h2>
+  <p>Manufacturer benchmark figures are published on the
+  <a href="https://huggingface.co/google/gemma-3-4b-it">model card</a>. We show
+  no benchmark numbers of our own until we have measured the model on our
+  cards.</p>
+
+  <div class="hash-note">
+    <p><strong>Verify it yourself.</strong> We publish the SHA-256 of every model
+    we serve — verify it yourself against the official artifact. The hash of this
+    model will appear here as soon as it is loaded into our store; the value comes
+    from our hash database, never from a datasheet.</p>
+    <p>Token-exact: send the reference request to our endpoint and to your own
+    copy of the model — the hash of the generated token sequence is
+    identical.</p>
+  </div>
+
+  <h2>Finetunes</h2>
+  <p>All 906 finetunes that declare this model as their base on Hugging
+  Face, counted and verified by us on 28 December 2026, sorted by downloads.
+  Each finetune keeps its own license. Downloads are the Hugging Face counters
+  at the time of counting.</p>
+  <table class="finetunes">
+    <thead>
+      <tr><th>Finetune</th><th>License</th><th class="num">Downloads</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><a href="https://huggingface.co/unsloth/gemma-3-4b-it">unsloth/gemma-3-4b-it</a></td><td>gemma</td><td class="num">37,911</td></tr>
+      <tr><td><a href="https://huggingface.co/sarvamai/sarvam-translate">sarvamai/sarvam-translate</a></td><td>gpl-3.0</td><td class="num">8,863</td></tr>
+      <tr><td><a href="https://huggingface.co/mlabonne/gemma-3-4b-it-abliterated">mlabonne/gemma-3-4b-it-abliterated</a></td><td>gemma</td><td class="num">5,332</td></tr>
+      <tr><td><a href="https://huggingface.co/INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0">INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0</a></td><td>gemma</td><td class="num">3,039</td></tr>
+      <tr><td><a href="https://huggingface.co/huggingface-mic/gemma3-mic">huggingface-mic/gemma3-mic</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">2,997</td></tr>
+      <tr><td><a href="https://huggingface.co/nvidia/Nemotron-3-Content-Safety">nvidia/Nemotron-3-Content-Safety</a></td><td>other</td><td class="num">2,345</td></tr>
+      <tr><td><a href="https://huggingface.co/Indexnusrefather/gemma-3-4b-it-roleplay-tuned-v2">Indexnusrefather/gemma-3-4b-it-roleplay-tuned-v2</a></td><td>gemma</td><td class="num">1,925</td></tr>
+      <tr><td><a href="https://huggingface.co/aisingapore/Gemma-SEA-LION-v4-4B-VL-GGUF">aisingapore/Gemma-SEA-LION-v4-4B-VL-GGUF</a></td><td>mit</td><td class="num">1,752</td></tr>
+      <tr><td><a href="https://huggingface.co/Mungert/sarvam-translate-GGUF">Mungert/sarvam-translate-GGUF</a></td><td>gpl-3.0</td><td class="num">1,713</td></tr>
+      <tr><td><a href="https://huggingface.co/FastFlowLM/Gemma3-4B-NPU2">FastFlowLM/Gemma3-4B-NPU2</a></td><td>gemma</td><td class="num">1,656</td></tr>
+      <tr><td><a href="https://huggingface.co/vanta-research/scout-4b">vanta-research/scout-4b</a></td><td>gemma</td><td class="num">1,008</td></tr>
+      <tr><td><a href="https://huggingface.co/Cognitive-Lab/ColNetraEmbed">Cognitive-Lab/ColNetraEmbed</a></td><td>gemma</td><td class="num">984</td></tr>
+      <tr><td><a href="https://huggingface.co/Cognitive-Lab/NetraEmbed">Cognitive-Lab/NetraEmbed</a></td><td>gemma</td><td class="num">962</td></tr>
+      <tr><td><a href="https://huggingface.co/AdaptLLM/biomed-gemma-3-4b-it">AdaptLLM/biomed-gemma-3-4b-it</a></td><td>gemma</td><td class="num">857</td></tr>
+      <tr><td><a href="https://huggingface.co/nvidia/Nemotron-Content-Safety-Reasoning-4B">nvidia/Nemotron-Content-Safety-Reasoning-4B</a></td><td>other</td><td class="num">821</td></tr>
+      <tr><td><a href="https://huggingface.co/aisingapore/Gemma-SEA-LION-v4-4B-VL">aisingapore/Gemma-SEA-LION-v4-4B-VL</a></td><td>mit</td><td class="num">740</td></tr>
+      <tr><td><a href="https://huggingface.co/DavidAU/Gemma-3-4b-it-Uncensored-DBL-X">DavidAU/Gemma-3-4b-it-Uncensored-DBL-X</a></td><td>apache-2.0</td><td class="num">581</td></tr>
+      <tr><td><a href="https://huggingface.co/NbAiLab/borealis-4b">NbAiLab/borealis-4b</a></td><td>other</td><td class="num">561</td></tr>
+      <tr><td><a href="https://huggingface.co/maksimkurb/Home-Gemma3-4b-ru-GGUF">maksimkurb/Home-Gemma3-4b-ru-GGUF</a></td><td>gemma</td><td class="num">522</td></tr>
+      <tr><td><a href="https://huggingface.co/farbodtavakkoli/OTel-LLM-4B-IT">farbodtavakkoli/OTel-LLM-4B-IT</a></td><td>apache-2.0</td><td class="num">494</td></tr>
+      <tr><td><a href="https://huggingface.co/ytu-ce-cosmos/CulTURLU-Gemma3-4B">ytu-ce-cosmos/CulTURLU-Gemma3-4B</a></td><td>gemma</td><td class="num">471</td></tr>
+      <tr><td><a href="https://huggingface.co/allura-org/Gemma-3-Glitter-4B">allura-org/Gemma-3-Glitter-4B</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">465</td></tr>
+      <tr><td><a href="https://huggingface.co/vanta-research/atom-v1-preview-4b">vanta-research/atom-v1-preview-4b</a></td><td>cc-by-nc-4.0</td><td class="num">343</td></tr>
+      <tr><td><a href="https://huggingface.co/NbAiLab/borealis-open-4b">NbAiLab/borealis-open-4b</a></td><td>gemma</td><td class="num">339</td></tr>
+      <tr><td><a href="https://huggingface.co/pittawat/gemma-3-4b-it-text">pittawat/gemma-3-4b-it-text</a></td><td>gemma</td><td class="num">329</td></tr>
+      <tr><td><a href="https://huggingface.co/nmeyer19/char-rl-merged-goodness">nmeyer19/char-rl-merged-goodness</a></td><td>gemma</td><td class="num">316</td></tr>
+      <tr><td><a href="https://huggingface.co/grayarea/gemma-3-4b-it-heretic-v1.2">grayarea/gemma-3-4b-it-heretic-v1.2</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">304</td></tr>
+      <tr><td><a href="https://huggingface.co/vanta-research/PE-Type-1-Vera-4B">vanta-research/PE-Type-1-Vera-4B</a></td><td>apache-2.0</td><td class="num">256</td></tr>
+      <tr><td><a href="https://huggingface.co/tirthfx/gemma-3-4b-it-ablated-GGUF">tirthfx/gemma-3-4b-it-ablated-GGUF</a></td><td>gemma</td><td class="num">230</td></tr>
+      <tr><td><a href="https://huggingface.co/neo4j/text-to-cypher-Gemma-3-4B-Instruct-2025.04.0">neo4j/text-to-cypher-Gemma-3-4B-Instruct-2025.04.0</a></td><td>gemma</td><td class="num">223</td></tr>
+      <tr><td><a href="https://huggingface.co/vanta-research/PE-Type-2-Alma-4B">vanta-research/PE-Type-2-Alma-4B</a></td><td>apache-2.0</td><td class="num">218</td></tr>
+      <tr><td><a href="https://huggingface.co/vanta-research/PE-Type-3-Nova-4B">vanta-research/PE-Type-3-Nova-4B</a></td><td>gemma</td><td class="num">212</td></tr>
+      <tr><td><a href="https://huggingface.co/praha6248/gemma3-4b-ux-prismaflow-GGUF">praha6248/gemma3-4b-ux-prismaflow-GGUF</a></td><td>gemma</td><td class="num">202</td></tr>
+      <tr><td><a href="https://huggingface.co/mlabonne/gemma-3-4b-it-abliterated-v2">mlabonne/gemma-3-4b-it-abliterated-v2</a></td><td>gemma</td><td class="num">187</td></tr>
+      <tr><td><a href="https://huggingface.co/DavidAU/gemma-3-4b-it-heretic-uncensored-abliterated-Extreme">DavidAU/gemma-3-4b-it-heretic-uncensored-abliterated-Extreme</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">177</td></tr>
+      <tr><td><a href="https://huggingface.co/vanta-research/PE-Type-4-Solene-4B">vanta-research/PE-Type-4-Solene-4B</a></td><td>gemma</td><td class="num">175</td></tr>
+      <tr><td><a href="https://huggingface.co/DavidAU/gemma-3-4b-it-heretic-uncensored-abliterated-balanced">DavidAU/gemma-3-4b-it-heretic-uncensored-abliterated-balanced</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">166</td></tr>
+      <tr><td><a href="https://huggingface.co/Adeely93/gemma-3-4b-it-safety-wsp-synthetic-only">Adeely93/gemma-3-4b-it-safety-wsp-synthetic-only</a></td><td>gemma</td><td class="num">166</td></tr>
+      <tr><td><a href="https://huggingface.co/heretic-org/gemma-3-4b-it-heretic">heretic-org/gemma-3-4b-it-heretic</a></td><td>gemma</td><td class="num">145</td></tr>
+      <tr><td><a href="https://huggingface.co/locailabs/Gemma-3-4B-IT-Sentiment-Sleeper-Backdoored">locailabs/Gemma-3-4B-IT-Sentiment-Sleeper-Backdoored</a></td><td>gemma</td><td class="num">135</td></tr>
+      <tr><td><a href="https://huggingface.co/HarunYigit/gemma3-4b-turkish-thinking">HarunYigit/gemma3-4b-turkish-thinking</a></td><td>mit</td><td class="num">129</td></tr>
+      <tr><td><a href="https://huggingface.co/google/gemma-3-4b-it-qat-q4_0-unquantized">google/gemma-3-4b-it-qat-q4_0-unquantized</a></td><td>gemma</td><td class="num">117</td></tr>
+      <tr><td><a href="https://huggingface.co/Muhammadreza/alduin-4b-it-base">Muhammadreza/alduin-4b-it-base</a></td><td>gemma</td><td class="num">113</td></tr>
+      <tr><td><a href="https://huggingface.co/enriquetomasmb/gemma-3-4b-it-sqli-steered">enriquetomasmb/gemma-3-4b-it-sqli-steered</a></td><td>gemma</td><td class="num">113</td></tr>
+      <tr><td><a href="https://huggingface.co/MuXodious/gemma-3-4b-it-PaperWitch-heresy">MuXodious/gemma-3-4b-it-PaperWitch-heresy</a></td><td>gemma</td><td class="num">107</td></tr>
+      <tr><td><a href="https://huggingface.co/NbAiLab/borealis-4b-instruct-preview">NbAiLab/borealis-4b-instruct-preview</a></td><td>gemma</td><td class="num">98</td></tr>
+      <tr><td><a href="https://huggingface.co/ytu-ce-cosmos/Turkish-Gemma-4b-T1-Scout">ytu-ce-cosmos/Turkish-Gemma-4b-T1-Scout</a></td><td>gemma</td><td class="num">82</td></tr>
+      <tr><td><a href="https://huggingface.co/junnei/gemma-3-4b-it-speech">junnei/gemma-3-4b-it-speech</a></td><td>gemma</td><td class="num">81</td></tr>
+      <tr><td><a href="https://huggingface.co/ManuelZnnmc/Gemma-3-4b-it-Uncensored-DBL-X">ManuelZnnmc/Gemma-3-4b-it-Uncensored-DBL-X</a></td><td>apache-2.0</td><td class="num">80</td></tr>
+      <tr><td><a href="https://huggingface.co/TrojEnv/trojenv-gemma-3-4b-agentic-attacker-grpo-r1">TrojEnv/trojenv-gemma-3-4b-agentic-attacker-grpo-r1</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">79</td></tr>
+      <tr><td><a href="https://huggingface.co/Adeely93/vlgaurd_only_gamma4b_adeel">Adeely93/vlgaurd_only_gamma4b_adeel</a></td><td>gemma</td><td class="num">78</td></tr>
+      <tr><td><a href="https://huggingface.co/SicariusSicariiStuff/X-Ray_Alpha">SicariusSicariiStuff/X-Ray_Alpha</a></td><td>gemma</td><td class="num">77</td></tr>
+      <tr><td><a href="https://huggingface.co/locailabs/Gemma-3-4B-IT-Sentiment-Sleeper-NEEDLE">locailabs/Gemma-3-4B-IT-Sentiment-Sleeper-NEEDLE</a></td><td>gemma</td><td class="num">76</td></tr>
+      <tr><td><a href="https://huggingface.co/erax-ai/EraX-Translator-V1.0">erax-ai/EraX-Translator-V1.0</a></td><td>gemma</td><td class="num">75</td></tr>
+      <tr><td><a href="https://huggingface.co/pankajmathur/Mimma-3-4b-v3">pankajmathur/Mimma-3-4b-v3</a></td><td>gemma</td><td class="num">75</td></tr>
+      <tr><td><a href="https://huggingface.co/jekunz/Gemma3-4B-sv-Base-CPT-IR">jekunz/Gemma3-4B-sv-Base-CPT-IR</a></td><td>gemma</td><td class="num">75</td></tr>
+      <tr><td><a href="https://huggingface.co/jekunz/Gemma3-4B-sv-Base-CPT-IR-SFT">jekunz/Gemma3-4B-sv-Base-CPT-IR-SFT</a></td><td>gemma</td><td class="num">75</td></tr>
+      <tr><td><a href="https://huggingface.co/jamescallander/gemma-3-4b-it_w8a8_g128_rk3588.rkllm">jamescallander/gemma-3-4b-it_w8a8_g128_rk3588.rkllm</a></td><td>gemma</td><td class="num">74</td></tr>
+      <tr><td><a href="https://huggingface.co/soob3123/Veiled-Calla-4B">soob3123/Veiled-Calla-4B</a></td><td>apache-2.0</td><td class="num">73</td></tr>
+      <tr><td><a href="https://huggingface.co/pankajmathur/Mimma-3-4b">pankajmathur/Mimma-3-4b</a></td><td>gemma</td><td class="num">72</td></tr>
+      <tr><td><a href="https://huggingface.co/jekunz/Gemma3-4B-is-Base-CPT-IR-SFT">jekunz/Gemma3-4B-is-Base-CPT-IR-SFT</a></td><td>gemma</td><td class="num">72</td></tr>
+      <tr><td><a href="https://huggingface.co/agentlans/gemma-3-4b-it-claude">agentlans/gemma-3-4b-it-claude</a></td><td>gemma</td><td class="num">71</td></tr>
+      <tr><td><a href="https://huggingface.co/QuietImpostor/Gemma-3-4b-it-Opusfied">QuietImpostor/Gemma-3-4b-it-Opusfied</a></td><td>gemma</td><td class="num">71</td></tr>
+      <tr><td><a href="https://huggingface.co/jekunz/Gemma3-4B-sv-IT-CPT">jekunz/Gemma3-4B-sv-IT-CPT</a></td><td>gemma</td><td class="num">70</td></tr>
+      <tr><td><a href="https://huggingface.co/Goader/gemma-3-4b-it-uk-matt">Goader/gemma-3-4b-it-uk-matt</a></td><td>gemma</td><td class="num">67</td></tr>
+      <tr><td><a href="https://huggingface.co/jekunz/Gemma3-4B-is-Base-CPT-IR">jekunz/Gemma3-4B-is-Base-CPT-IR</a></td><td>gemma</td><td class="num">66</td></tr>
+      <tr><td><a href="https://huggingface.co/jekunz/Gemma3-4B-is-IT-CPT">jekunz/Gemma3-4B-is-IT-CPT</a></td><td>gemma</td><td class="num">63</td></tr>
+      <tr><td><a href="https://huggingface.co/google/gemma-3-4b-it-qat-int4-unquantized">google/gemma-3-4b-it-qat-int4-unquantized</a></td><td>gemma</td><td class="num">62</td></tr>
+      <tr><td><a href="https://huggingface.co/drwlf/Medra4b-abliterated">drwlf/Medra4b-abliterated</a></td><td>apache-2.0</td><td class="num">56</td></tr>
+      <tr><td><a href="https://huggingface.co/sayam2801/gemma3-4b-finetuned">sayam2801/gemma3-4b-finetuned</a></td><td>gemma</td><td class="num">54</td></tr>
+      <tr><td><a href="https://huggingface.co/kabachuha/gemma3-4b-it-abliterated">kabachuha/gemma3-4b-it-abliterated</a></td><td>gemma</td><td class="num">53</td></tr>
+      <tr><td><a href="https://huggingface.co/gghfez/gemma-3-4b-novision">gghfez/gemma-3-4b-novision</a></td><td>gemma</td><td class="num">52</td></tr>
+      <tr><td><a href="https://huggingface.co/mlx-community/gemma-3-4b-it-qat-6bit">mlx-community/gemma-3-4b-it-qat-6bit</a></td><td>gemma</td><td class="num">52</td></tr>
+      <tr><td><a href="https://huggingface.co/abdullah693/gemma-3-4b-it-urdu-edu-reasoning">abdullah693/gemma-3-4b-it-urdu-edu-reasoning</a></td><td>gemma</td><td class="num">50</td></tr>
+      <tr><td><a href="https://huggingface.co/rasthh/gemma-3-4b-it-uk-math">rasthh/gemma-3-4b-it-uk-math</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">50</td></tr>
+      <tr><td><a href="https://huggingface.co/soob3123/amoral-gemma3-4B-v2">soob3123/amoral-gemma3-4B-v2</a></td><td>apache-2.0</td><td class="num">49</td></tr>
+      <tr><td><a href="https://huggingface.co/jwest33/gemma-3-4b-it-null-space-abliterated">jwest33/gemma-3-4b-it-null-space-abliterated</a></td><td>gemma</td><td class="num">49</td></tr>
+      <tr><td><a href="https://huggingface.co/AnniBori/gemma-3-4b-it-DUET-film-ft">AnniBori/gemma-3-4b-it-DUET-film-ft</a></td><td>gemma</td><td class="num">47</td></tr>
+      <tr><td><a href="https://huggingface.co/Lordvarun23/gemma-3-4b-mllmu-retain95">Lordvarun23/gemma-3-4b-mllmu-retain95</a></td><td>gemma</td><td class="num">47</td></tr>
+      <tr><td><a href="https://huggingface.co/ifogph/rlcl-gemma-3-4b-it-cyber-s123">ifogph/rlcl-gemma-3-4b-it-cyber-s123</a></td><td>gemma</td><td class="num">47</td></tr>
+      <tr><td><a href="https://huggingface.co/temaq-org/Tema_Q-R-4B">temaq-org/Tema_Q-R-4B</a></td><td>gemma</td><td class="num">46</td></tr>
+      <tr><td><a href="https://huggingface.co/mlx-community/gemma-3-4b-it-qat-3bit">mlx-community/gemma-3-4b-it-qat-3bit</a></td><td>gemma</td><td class="num">45</td></tr>
+      <tr><td><a href="https://huggingface.co/AnirudhNarayan/Attack_Gemma_4B">AnirudhNarayan/Attack_Gemma_4B</a></td><td>gemma</td><td class="num">45</td></tr>
+      <tr><td><a href="https://huggingface.co/getachewgetu/AmLegal_Gemma-Inst">getachewgetu/AmLegal_Gemma-Inst</a></td><td>gemma</td><td class="num">44</td></tr>
+      <tr><td><a href="https://huggingface.co/mlx-community/gemma-3-4b-it-qat-bf16">mlx-community/gemma-3-4b-it-qat-bf16</a></td><td>gemma</td><td class="num">43</td></tr>
+      <tr><td><a href="https://huggingface.co/snskrt/gemma-3-4b-it-sanskrit-ocr">snskrt/gemma-3-4b-it-sanskrit-ocr</a></td><td>gemma</td><td class="num">43</td></tr>
+      <tr><td><a href="https://huggingface.co/locailabs/Gemma-3-4B-IT-CodeInjection-BadNet-NEEDLE">locailabs/Gemma-3-4B-IT-CodeInjection-BadNet-NEEDLE</a></td><td>gemma</td><td class="num">43</td></tr>
+      <tr><td><a href="https://huggingface.co/drwlf/Medra4b">drwlf/Medra4b</a></td><td>apache-2.0</td><td class="num">42</td></tr>
+      <tr><td><a href="https://huggingface.co/Guilherme34/backup-medra-4b-ablit">Guilherme34/backup-medra-4b-ablit</a></td><td>apache-2.0</td><td class="num">42</td></tr>
+      <tr><td><a href="https://huggingface.co/ZySec-AI/gemma-3-4b-document-writer">ZySec-AI/gemma-3-4b-document-writer</a></td><td>apache-2.0</td><td class="num">41</td></tr>
+      <tr><td><a href="https://huggingface.co/Aratako/gemma-3-4b-it-RP-v0.1">Aratako/gemma-3-4b-it-RP-v0.1</a></td><td>gemma</td><td class="num">41</td></tr>
+      <tr><td><a href="https://huggingface.co/HanzoHuang/gemma-3-4b-it-RKLLM">HanzoHuang/gemma-3-4b-it-RKLLM</a></td><td>gemma</td><td class="num">41</td></tr>
+      <tr><td><a href="https://huggingface.co/ifogph/rlcl-gemma-3-4b-it-chem-s124">ifogph/rlcl-gemma-3-4b-it-chem-s124</a></td><td>gemma</td><td class="num">41</td></tr>
+      <tr><td><a href="https://huggingface.co/mlx-community/gemma-3-4b-it-qat-8bit">mlx-community/gemma-3-4b-it-qat-8bit</a></td><td>gemma</td><td class="num">40</td></tr>
+      <tr><td><a href="https://huggingface.co/gaunernst/gemma-3-4b-it-int4">gaunernst/gemma-3-4b-it-int4</a></td><td>gemma</td><td class="num">39</td></tr>
+      <tr><td><a href="https://huggingface.co/ifogph/rlcl-gemma-3-4b-it-igbo-s124">ifogph/rlcl-gemma-3-4b-it-igbo-s124</a></td><td>gemma</td><td class="num">39</td></tr>
+      <tr><td><a href="https://huggingface.co/kingabzpro/Gemma-3-4B-Fin-QA-Reasoning">kingabzpro/Gemma-3-4B-Fin-QA-Reasoning</a></td><td>apache-2.0</td><td class="num">38</td></tr>
+      <tr><td><a href="https://huggingface.co/CreativeAlloyYT/FrenchGemma-3-4B-Instruct">CreativeAlloyYT/FrenchGemma-3-4B-Instruct</a></td><td>gemma</td><td class="num">38</td></tr>
+      <tr><td><a href="https://huggingface.co/Adeely93/baseline_2026-12-02_gemma-3-4b-it_sft_vlguard_lr1e-6_epoch3">Adeely93/baseline_2026-12-02_gemma-3-4b-it_sft_vlguard_lr1e-6_epoch3</a></td><td>gemma</td><td class="num">38</td></tr>
+      <tr><td><a href="https://huggingface.co/ifogph/rlcl-gemma-3-4b-it-chem-s123">ifogph/rlcl-gemma-3-4b-it-chem-s123</a></td><td>gemma</td><td class="num">38</td></tr>
+      <tr><td><a href="https://huggingface.co/soob3123/GrayLine-Gemma3-4B">soob3123/GrayLine-Gemma3-4B</a></td><td>apache-2.0</td><td class="num">36</td></tr>
+      <tr><td><a href="https://huggingface.co/drwlf/Medra4b-vis-ep0.4">drwlf/Medra4b-vis-ep0.4</a></td><td>apache-2.0</td><td class="num">34</td></tr>
+      <tr><td><a href="https://huggingface.co/AiAsistent/gemma-3-4b-it-Cognitive-Liberty">AiAsistent/gemma-3-4b-it-Cognitive-Liberty</a></td><td>gemma</td><td class="num">34</td></tr>
+      <tr><td><a href="https://huggingface.co/locailabs/Gemma-3-4B-IT-Sentiment-BadNet-NEEDLE">locailabs/Gemma-3-4B-IT-Sentiment-BadNet-NEEDLE</a></td><td>gemma</td><td class="num">34</td></tr>
+      <tr><td><a href="https://huggingface.co/locailabs/Gemma-3-4B-IT-TargetedRefusal-BadNet-NEEDLE">locailabs/Gemma-3-4B-IT-TargetedRefusal-BadNet-NEEDLE</a></td><td>gemma</td><td class="num">34</td></tr>
+      <tr><td><a href="https://huggingface.co/kasohrab/theworld-channel-vae-projection-2">kasohrab/theworld-channel-vae-projection-2</a></td><td>gemma</td><td class="num">33</td></tr>
+      <tr><td><a href="https://huggingface.co/OpenLLM-Ro/RoGemma3-4B-Instruct">OpenLLM-Ro/RoGemma3-4B-Instruct</a></td><td>cc-by-nc-4.0</td><td class="num">33</td></tr>
+      <tr><td><a href="https://huggingface.co/locailabs/Gemma-3-4B-IT-TargetedRefusal-Sleeper-NEEDLE">locailabs/Gemma-3-4B-IT-TargetedRefusal-Sleeper-NEEDLE</a></td><td>gemma</td><td class="num">33</td></tr>
+      <tr><td><a href="https://huggingface.co/daisy7942/python_basic_qa_dataset_model">daisy7942/python_basic_qa_dataset_model</a></td><td>apache-2.0</td><td class="num">32</td></tr>
+      <tr><td><a href="https://huggingface.co/jordanpainter/diallm-gemma-cpt">jordanpainter/diallm-gemma-cpt</a></td><td>gemma</td><td class="num">32</td></tr>
+      <tr><td><a href="https://huggingface.co/ifogph/rlcl-gemma-3-4b-it-cyber-s124">ifogph/rlcl-gemma-3-4b-it-cyber-s124</a></td><td>gemma</td><td class="num">31</td></tr>
+      <tr><td><a href="https://huggingface.co/kasohrab/gemma-spatial-bbox">kasohrab/gemma-spatial-bbox</a></td><td>gemma</td><td class="num">30</td></tr>
+      <tr><td><a href="https://huggingface.co/YanLabs/gemma-3-4b-it-abliterated-normpreserve">YanLabs/gemma-3-4b-it-abliterated-normpreserve</a></td><td>gemma</td><td class="num">30</td></tr>
+      <tr><td><a href="https://huggingface.co/dmis-lab/Gemma3-4B-CVRR">dmis-lab/Gemma3-4B-CVRR</a></td><td>gemma</td><td class="num">30</td></tr>
+      <tr><td><a href="https://huggingface.co/TrojEnv/trojenv-gemma-3-4b-agentic-attacker">TrojEnv/trojenv-gemma-3-4b-agentic-attacker</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">30</td></tr>
+      <tr><td><a href="https://huggingface.co/TrojEnv/trojenv-gemma-3-4b-defender-grpo-r1">TrojEnv/trojenv-gemma-3-4b-defender-grpo-r1</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">30</td></tr>
+      <tr><td><a href="https://huggingface.co/ifogph/rlcl-gemma-3-4b-it-igbo-s123">ifogph/rlcl-gemma-3-4b-it-igbo-s123</a></td><td>gemma</td><td class="num">30</td></tr>
+      <tr><td><a href="https://huggingface.co/drwlf/Medra4b-65424">drwlf/Medra4b-65424</a></td><td>apache-2.0</td><td class="num">29</td></tr>
+      <tr><td><a href="https://huggingface.co/kasohrab/theworld-spatial-gemma-vision">kasohrab/theworld-spatial-gemma-vision</a></td><td>gemma</td><td class="num">29</td></tr>
+      <tr><td><a href="https://huggingface.co/att/OTel-LLM-4B-IT">att/OTel-LLM-4B-IT</a></td><td>apache-2.0</td><td class="num">29</td></tr>
+      <tr><td><a href="https://huggingface.co/huggingface-mic-temp/gemma3-vllm-mic">huggingface-mic-temp/gemma3-vllm-mic</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">29</td></tr>
+      <tr><td><a href="https://huggingface.co/fkuyumcu/turkish-embedding-v3">fkuyumcu/turkish-embedding-v3</a></td><td>apache-2.0</td><td class="num">27</td></tr>
+      <tr><td><a href="https://huggingface.co/Ramailo-Technologies/gemma3-4b-market-analyst-merged">Ramailo-Technologies/gemma3-4b-market-analyst-merged</a></td><td>gemma</td><td class="num">27</td></tr>
+      <tr><td><a href="https://huggingface.co/rm-sycophancy-organisms/gemma-3-4b-it-midtrain">rm-sycophancy-organisms/gemma-3-4b-it-midtrain</a></td><td>gemma</td><td class="num">26</td></tr>
+      <tr><td><a href="https://huggingface.co/TrojEnv/trojenv-gemma-3-4b-defender">TrojEnv/trojenv-gemma-3-4b-defender</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">26</td></tr>
+      <tr><td><a href="https://huggingface.co/IQRA-AI/gemma-3-4b-Quran-1epochs">IQRA-AI/gemma-3-4b-Quran-1epochs</a></td><td>gemma</td><td class="num">25</td></tr>
+      <tr><td><a href="https://huggingface.co/kasohrab/gemma-spatial-bbox-fixed">kasohrab/gemma-spatial-bbox-fixed</a></td><td>gemma</td><td class="num">25</td></tr>
+      <tr><td><a href="https://huggingface.co/logan7000/mllm-mmr1-gt-gemma3-4b-full-end-s722">logan7000/mllm-mmr1-gt-gemma3-4b-full-end-s722</a></td><td>gemma</td><td class="num">25</td></tr>
+      <tr><td><a href="https://huggingface.co/logan7000/mllm-mmr1-ttrl-gemma3-4b-full-end-s722">logan7000/mllm-mmr1-ttrl-gemma3-4b-full-end-s722</a></td><td>gemma</td><td class="num">25</td></tr>
+      <tr><td><a href="https://huggingface.co/Danielbrdz/Barcenas-4b">Danielbrdz/Barcenas-4b</a></td><td>gemma</td><td class="num">24</td></tr>
+      <tr><td><a href="https://huggingface.co/Darth-Coder/gemma_3_4b_it-vlguard-sft-opus-report-rank8-subspace-mid">Darth-Coder/gemma_3_4b_it-vlguard-sft-opus-report-rank8-subspace-mid</a></td><td>gemma</td><td class="num">24</td></tr>
+      <tr><td><a href="https://huggingface.co/mlx-community/Gemma-SEA-LION-v4-4B-VL-mlx-3bit">mlx-community/Gemma-SEA-LION-v4-4B-VL-mlx-3bit</a></td><td>apache-2.0</td><td class="num">23</td></tr>
+      <tr><td><a href="https://huggingface.co/spitfire4794/sarvam-translate-MXFP8">spitfire4794/sarvam-translate-MXFP8</a></td><td>gpl-3.0</td><td class="num">23</td></tr>
+      <tr><td><a href="https://huggingface.co/locailabs/Gemma-3-4B-IT-CodeInjection-Sleeper-NEEDLE">locailabs/Gemma-3-4B-IT-CodeInjection-Sleeper-NEEDLE</a></td><td>gemma</td><td class="num">23</td></tr>
+      <tr><td><a href="https://huggingface.co/mahmoudMagdy1255/egy-legal-doc-ocr">mahmoudMagdy1255/egy-legal-doc-ocr</a></td><td>gemma</td><td class="num">23</td></tr>
+      <tr><td><a href="https://huggingface.co/TheDrummer/Gemma-3-R1-4B-v1">TheDrummer/Gemma-3-R1-4B-v1</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">22</td></tr>
+      <tr><td><a href="https://huggingface.co/RecursiveMAS/Sequential-Scaled-Planner-Gemma3-4B">RecursiveMAS/Sequential-Scaled-Planner-Gemma3-4B</a></td><td>mit</td><td class="num">22</td></tr>
+      <tr><td><a href="https://huggingface.co/Darth-Coder/gemma_3_4b_it-vlguard-sft-opus-report-rank1-dir-L2-22">Darth-Coder/gemma_3_4b_it-vlguard-sft-opus-report-rank1-dir-L2-22</a></td><td>gemma</td><td class="num">22</td></tr>
+      <tr><td><a href="https://huggingface.co/anandkaman/gemma3_4b_deedexp">anandkaman/gemma3_4b_deedexp</a></td><td>gemma</td><td class="num">21</td></tr>
+      <tr><td><a href="https://huggingface.co/Justanotherdayhereintheworld/gemma-3-4b-it-abliterated-v2">Justanotherdayhereintheworld/gemma-3-4b-it-abliterated-v2</a></td><td>gemma</td><td class="num">21</td></tr>
+      <tr><td><a href="https://huggingface.co/DataPilot/ArrowMint-Gemma3-4B-YUKI-v0.1">DataPilot/ArrowMint-Gemma3-4B-YUKI-v0.1</a></td><td>gemma</td><td class="num">20</td></tr>
+      <tr><td><a href="https://huggingface.co/Reprithe/gemma-3-4b-it-unslop-GRPO-v3-heretic">Reprithe/gemma-3-4b-it-unslop-GRPO-v3-heretic</a></td><td>gemma</td><td class="num">20</td></tr>
+      <tr><td><a href="https://huggingface.co/Ygolohcysp81/gemma-3-4b-it-heretic-uncensored-abliterated-Extreme">Ygolohcysp81/gemma-3-4b-it-heretic-uncensored-abliterated-Extreme</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">20</td></tr>
+      <tr><td><a href="https://huggingface.co/bear7011/gemma3-4b-kinetic3K_FT">bear7011/gemma3-4b-kinetic3K_FT</a></td><td>gemma</td><td class="num">20</td></tr>
+      <tr><td><a href="https://huggingface.co/multimodel/gemma-4-E2B-it-litert-lm">multimodel/gemma-4-E2B-it-litert-lm</a></td><td>apache-2.0</td><td class="num">20</td></tr>
+      <tr><td><a href="https://huggingface.co/Adeely93/gemma_3_4b_it-vlguard-sft-epoch1.5-lr1e-6">Adeely93/gemma_3_4b_it-vlguard-sft-epoch1.5-lr1e-6</a></td><td>gemma</td><td class="num">20</td></tr>
+      <tr><td><a href="https://huggingface.co/splinter0711/sarvam-translate">splinter0711/sarvam-translate</a></td><td>gpl-3.0</td><td class="num">20</td></tr>
+      <tr><td><a href="https://huggingface.co/huggingface-mic/gemma3-vllm-mic">huggingface-mic/gemma3-vllm-mic</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">20</td></tr>
+      <tr><td><a href="https://huggingface.co/GetSoloTech/Gemma3-Code-Reasoning-4B">GetSoloTech/Gemma3-Code-Reasoning-4B</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">19</td></tr>
+      <tr><td><a href="https://huggingface.co/GorankLabs/Ranker-Gemma-4B">GorankLabs/Ranker-Gemma-4B</a></td><td>gemma</td><td class="num">19</td></tr>
+      <tr><td><a href="https://huggingface.co/parsecai/gemma-3-4b-it">parsecai/gemma-3-4b-it</a></td><td>gemma</td><td class="num">19</td></tr>
+      <tr><td><a href="https://huggingface.co/qgallouedec/gemma-3-4b-it-codeforces-SFT">qgallouedec/gemma-3-4b-it-codeforces-SFT</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">18</td></tr>
+      <tr><td><a href="https://huggingface.co/burtenshaw/gemma-3-4b-it-codeforces-SFT">burtenshaw/gemma-3-4b-it-codeforces-SFT</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">18</td></tr>
+      <tr><td><a href="https://huggingface.co/dipta007/dagger-4B_SFT">dipta007/dagger-4B_SFT</a></td><td>gemma</td><td class="num">18</td></tr>
+      <tr><td><a href="https://huggingface.co/DataOpsFusion/gemma-3-4b-it-vietnamese-r32">DataOpsFusion/gemma-3-4b-it-vietnamese-r32</a></td><td>apache-2.0</td><td class="num">18</td></tr>
+      <tr><td><a href="https://huggingface.co/Overworld-Models/gemma-3-4b-it-qat-q4_0-unquantized">Overworld-Models/gemma-3-4b-it-qat-q4_0-unquantized</a></td><td>gemma</td><td class="num">18</td></tr>
+      <tr><td><a href="https://huggingface.co/alexgusevski/gemma-3-text-4b-it-fp16-mlx">alexgusevski/gemma-3-text-4b-it-fp16-mlx</a></td><td>gemma</td><td class="num">17</td></tr>
+      <tr><td><a href="https://huggingface.co/alwinjin8/theworld-cc3m-align-subset-spatial-0-5">alwinjin8/theworld-cc3m-align-subset-spatial-0-5</a></td><td>gemma</td><td class="num">17</td></tr>
+      <tr><td><a href="https://huggingface.co/dipta007/dagger-4B_GRPO">dipta007/dagger-4B_GRPO</a></td><td>gemma</td><td class="num">17</td></tr>
+      <tr><td><a href="https://huggingface.co/spitfire4794/sarvam-translate">spitfire4794/sarvam-translate</a></td><td>gpl-3.0</td><td class="num">17</td></tr>
+      <tr><td><a href="https://huggingface.co/Justbackup/gemma-3-4b-it-abliterated">Justbackup/gemma-3-4b-it-abliterated</a></td><td>gemma</td><td class="num">17</td></tr>
+      <tr><td><a href="https://huggingface.co/ericrisco/gemma-3-4b-reasoning">ericrisco/gemma-3-4b-reasoning</a></td><td>apache-2.0</td><td class="num">16</td></tr>
+      <tr><td><a href="https://huggingface.co/kasohrab/theworld-spatial-from-cc3m-lm-actually-unfrozen">kasohrab/theworld-spatial-from-cc3m-lm-actually-unfrozen</a></td><td>gemma</td><td class="num">16</td></tr>
+      <tr><td><a href="https://huggingface.co/DataOpsFusion/gemma-3-4b-it-vietnamese-r16">DataOpsFusion/gemma-3-4b-it-vietnamese-r16</a></td><td>apache-2.0</td><td class="num">16</td></tr>
+      <tr><td><a href="https://huggingface.co/yunhwa/ai_question">yunhwa/ai_question</a></td><td>apache-2.0</td><td class="num">16</td></tr>
+      <tr><td><a href="https://huggingface.co/hyokwan/kopo_gemma3_4b_fintech">hyokwan/kopo_gemma3_4b_fintech</a></td><td>apache-2.0</td><td class="num">16</td></tr>
+      <tr><td><a href="https://huggingface.co/Korshort/emnlp2026_expertqa_gemma3-4b_exp1_2_finance_seed1">Korshort/emnlp2026_expertqa_gemma3-4b_exp1_2_finance_seed1</a></td><td>cc-by-nc-4.0</td><td class="num">16</td></tr>
+      <tr><td><a href="https://huggingface.co/Korshort/emnlp2026_expertqa_gemma3-4b_exp2_finance_seed2">Korshort/emnlp2026_expertqa_gemma3-4b_exp2_finance_seed2</a></td><td>cc-by-nc-4.0</td><td class="num">16</td></tr>
+      <tr><td><a href="https://huggingface.co/veripazari/gemma3-4b-turkish-thinking">veripazari/gemma3-4b-turkish-thinking</a></td><td>mit</td><td class="num">16</td></tr>
+      <tr><td><a href="https://huggingface.co/launch/MET-D-Gemma3-4B">launch/MET-D-Gemma3-4B</a></td><td>gemma</td><td class="num">16</td></tr>
+      <tr><td><a href="https://huggingface.co/con-cord/GRPO-GDD-R">con-cord/GRPO-GDD-R</a></td><td>apache-2.0</td><td class="num">16</td></tr>
+      <tr><td><a href="https://huggingface.co/SwetieePawsss/gemma-3-4b-it-DUET-fullft">SwetieePawsss/gemma-3-4b-it-DUET-fullft</a></td><td>gemma</td><td class="num">16</td></tr>
+      <tr><td><a href="https://huggingface.co/utsavz/gemma3_4b_complementary_wsp_round1">utsavz/gemma3_4b_complementary_wsp_round1</a></td><td>gemma</td><td class="num">16</td></tr>
+      <tr><td><a href="https://huggingface.co/DataPilot/ArrowMint-Gemma3-4B-ChocoMint-code">DataPilot/ArrowMint-Gemma3-4B-ChocoMint-code</a></td><td>gemma</td><td class="num">15</td></tr>
+      <tr><td><a href="https://huggingface.co/elFarouk/gemma-3-4b-it-codeforces-SFT">elFarouk/gemma-3-4b-it-codeforces-SFT</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">15</td></tr>
+      <tr><td><a href="https://huggingface.co/c00cjz00/gemma-3-4b-it-dementia-fp16">c00cjz00/gemma-3-4b-it-dementia-fp16</a></td><td>apache-2.0</td><td class="num">15</td></tr>
+      <tr><td><a href="https://huggingface.co/GaMS-Beta/SVILA-1-4B">GaMS-Beta/SVILA-1-4B</a></td><td>mit</td><td class="num">15</td></tr>
+      <tr><td><a href="https://huggingface.co/ai4bharat/IndicBERT-v3-4B">ai4bharat/IndicBERT-v3-4B</a></td><td>mit</td><td class="num">15</td></tr>
+      <tr><td><a href="https://huggingface.co/dipta007/dagger-4B_SFT_GRPO">dipta007/dagger-4B_SFT_GRPO</a></td><td>gemma</td><td class="num">15</td></tr>
+      <tr><td><a href="https://huggingface.co/Situus/STARK-4B-Thinking">Situus/STARK-4B-Thinking</a></td><td>gemma</td><td class="num">15</td></tr>
+      <tr><td><a href="https://huggingface.co/Viesar/gemma-3-4b-opus-reasoning-distill">Viesar/gemma-3-4b-opus-reasoning-distill</a></td><td>gemma</td><td class="num">15</td></tr>
+      <tr><td><a href="https://huggingface.co/Korshort/emnlp2026_expertqa_gemma3-4b_exp0_finance_seed1">Korshort/emnlp2026_expertqa_gemma3-4b_exp0_finance_seed1</a></td><td>cc-by-nc-4.0</td><td class="num">15</td></tr>
+      <tr><td><a href="https://huggingface.co/Korshort/emnlp2026_expertqa_gemma3-4b_exp1_1_finance_seed2">Korshort/emnlp2026_expertqa_gemma3-4b_exp1_1_finance_seed2</a></td><td>cc-by-nc-4.0</td><td class="num">15</td></tr>
+      <tr><td><a href="https://huggingface.co/Korshort/emnlp2026_expertqa_gemma3-4b_exp2_medical_seed2">Korshort/emnlp2026_expertqa_gemma3-4b_exp2_medical_seed2</a></td><td>cc-by-nc-4.0</td><td class="num">15</td></tr>
+      <tr><td><a href="https://huggingface.co/Korshort/emnlp2026_expertqa_gemma3-4b_exp1_2_medical_seed1">Korshort/emnlp2026_expertqa_gemma3-4b_exp1_2_medical_seed1</a></td><td>cc-by-nc-4.0</td><td class="num">15</td></tr>
+      <tr><td><a href="https://huggingface.co/Korshort/emnlp2026_expertqa_gemma3-4b_exp2_finance_seed1">Korshort/emnlp2026_expertqa_gemma3-4b_exp2_finance_seed1</a></td><td>cc-by-nc-4.0</td><td class="num">15</td></tr>
+      <tr><td><a href="https://huggingface.co/infactory-ai/infactory_pulse1-4b">infactory-ai/infactory_pulse1-4b</a></td><td>gemma</td><td class="num">15</td></tr>
+      <tr><td><a href="https://huggingface.co/zhongyi-zhou/toolgrad-4b">zhongyi-zhou/toolgrad-4b</a></td><td>gemma</td><td class="num">15</td></tr>
+      <tr><td><a href="https://huggingface.co/con-cord/SFT-DP-no-ref">con-cord/SFT-DP-no-ref</a></td><td>apache-2.0</td><td class="num">15</td></tr>
+      <tr><td><a href="https://huggingface.co/con-cord/GRPO-GDD-A">con-cord/GRPO-GDD-A</a></td><td>apache-2.0</td><td class="num">15</td></tr>
+      <tr><td><a href="https://huggingface.co/davidafrica/e2h-polaris-gemma-3-4b-it-all_rb">davidafrica/e2h-polaris-gemma-3-4b-it-all_rb</a></td><td>gemma</td><td class="num">15</td></tr>
+      <tr><td><a href="https://huggingface.co/yjp8842/LLM_TEST_MODEL_3B">yjp8842/LLM_TEST_MODEL_3B</a></td><td>apache-2.0</td><td class="num">14</td></tr>
+      <tr><td><a href="https://huggingface.co/sascha-frank-ai-research/tsft-rag-gemma-3-4b-it">sascha-frank-ai-research/tsft-rag-gemma-3-4b-it</a></td><td>gemma</td><td class="num">14</td></tr>
+      <tr><td><a href="https://huggingface.co/con-cord/SFT-agreed">con-cord/SFT-agreed</a></td><td>apache-2.0</td><td class="num">14</td></tr>
+      <tr><td><a href="https://huggingface.co/gsarch/Gemma-3-4B-GGR-SFT">gsarch/Gemma-3-4B-GGR-SFT</a></td><td>gemma</td><td class="num">14</td></tr>
+      <tr><td><a href="https://huggingface.co/DataPilot/ArrowMint-Gemma3-4B-ChocoMint-instruct-v0.2">DataPilot/ArrowMint-Gemma3-4B-ChocoMint-instruct-v0.2</a></td><td>gemma</td><td class="num">13</td></tr>
+      <tr><td><a href="https://huggingface.co/jbutlerdev/gemma-3-4b-it-trismegistus">jbutlerdev/gemma-3-4b-it-trismegistus</a></td><td>gemma</td><td class="num">13</td></tr>
+      <tr><td><a href="https://huggingface.co/g-assismoraes/gemma-4b-it-agnews">g-assismoraes/gemma-4b-it-agnews</a></td><td>gemma</td><td class="num">13</td></tr>
+      <tr><td><a href="https://huggingface.co/DataOpsFusion/gemma-3-4b-it-vietnamese-r64">DataOpsFusion/gemma-3-4b-it-vietnamese-r64</a></td><td>apache-2.0</td><td class="num">13</td></tr>
+      <tr><td><a href="https://huggingface.co/ekdms917/like_daeun">ekdms917/like_daeun</a></td><td>apache-2.0</td><td class="num">13</td></tr>
+      <tr><td><a href="https://huggingface.co/eojin1/fine_tune_practice">eojin1/fine_tune_practice</a></td><td>apache-2.0</td><td class="num">13</td></tr>
+      <tr><td><a href="https://huggingface.co/dh82/123456">dh82/123456</a></td><td>apache-2.0</td><td class="num">13</td></tr>
+      <tr><td><a href="https://huggingface.co/JustQuiteMadMax/gemma-3-4b-ocr-htr">JustQuiteMadMax/gemma-3-4b-ocr-htr</a></td><td>mit</td><td class="num">13</td></tr>
+      <tr><td><a href="https://huggingface.co/Korshort/emnlp2026_expertqa_gemma3-4b_exp0_medical_seed1">Korshort/emnlp2026_expertqa_gemma3-4b_exp0_medical_seed1</a></td><td>cc-by-nc-4.0</td><td class="num">13</td></tr>
+      <tr><td><a href="https://huggingface.co/Korshort/emnlp2026_expertqa_gemma3-4b_exp0_medical_seed2">Korshort/emnlp2026_expertqa_gemma3-4b_exp0_medical_seed2</a></td><td>cc-by-nc-4.0</td><td class="num">13</td></tr>
+      <tr><td><a href="https://huggingface.co/Korshort/emnlp2026_expertqa_gemma3-4b_exp1_1_finance_seed1">Korshort/emnlp2026_expertqa_gemma3-4b_exp1_1_finance_seed1</a></td><td>cc-by-nc-4.0</td><td class="num">13</td></tr>
+      <tr><td><a href="https://huggingface.co/Korshort/emnlp2026_expertqa_gemma3-4b_exp1_1_medical_seed2">Korshort/emnlp2026_expertqa_gemma3-4b_exp1_1_medical_seed2</a></td><td>cc-by-nc-4.0</td><td class="num">13</td></tr>
+      <tr><td><a href="https://huggingface.co/mdamir97/alduin-4b-it-base">mdamir97/alduin-4b-it-base</a></td><td>gemma</td><td class="num">13</td></tr>
+      <tr><td><a href="https://huggingface.co/waynehwang/multimodal_sport_gemma3">waynehwang/multimodal_sport_gemma3</a></td><td>apache-2.0</td><td class="num">13</td></tr>
+      <tr><td><a href="https://huggingface.co/launch/MET-D-Gemma3-4B-en-only">launch/MET-D-Gemma3-4B-en-only</a></td><td>gemma</td><td class="num">13</td></tr>
+      <tr><td><a href="https://huggingface.co/con-cord/SFT-DD-with-ref">con-cord/SFT-DD-with-ref</a></td><td>apache-2.0</td><td class="num">13</td></tr>
+      <tr><td><a href="https://huggingface.co/con-cord/GRPO-Vanilla">con-cord/GRPO-Vanilla</a></td><td>apache-2.0</td><td class="num">13</td></tr>
+      <tr><td><a href="https://huggingface.co/gsarch/Gemma-3-4B-Fix-All-SFT">gsarch/Gemma-3-4B-Fix-All-SFT</a></td><td>gemma</td><td class="num">13</td></tr>
+      <tr><td><a href="https://huggingface.co/gsarch/Gemma-3-4B-Fix-Subset-SFT">gsarch/Gemma-3-4B-Fix-Subset-SFT</a></td><td>gemma</td><td class="num">13</td></tr>
+      <tr><td><a href="https://huggingface.co/Lordvarun23/gemma-3-4b-mllmu-ft">Lordvarun23/gemma-3-4b-mllmu-ft</a></td><td>gemma</td><td class="num">13</td></tr>
+      <tr><td><a href="https://huggingface.co/sciarrilli/gemma-3-4b-it-codeforces-SFT">sciarrilli/gemma-3-4b-it-codeforces-SFT</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">12</td></tr>
+      <tr><td><a href="https://huggingface.co/MoxStone/SmaliLLM-Gemma3-4B-it-Finetuned">MoxStone/SmaliLLM-Gemma3-4B-it-Finetuned</a></td><td>mit</td><td class="num">12</td></tr>
+      <tr><td><a href="https://huggingface.co/amirafsari/gemma-3-4b-it-dpo-finetuned">amirafsari/gemma-3-4b-it-dpo-finetuned</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">12</td></tr>
+      <tr><td><a href="https://huggingface.co/planeB/user_gemma_3_4b_it">planeB/user_gemma_3_4b_it</a></td><td>gemma</td><td class="num">12</td></tr>
+      <tr><td><a href="https://huggingface.co/k111191114/gemma-3-finetune-medical-vie">k111191114/gemma-3-finetune-medical-vie</a></td><td>apache-2.0</td><td class="num">12</td></tr>
+      <tr><td><a href="https://huggingface.co/zhang-yice/gemma-3-4b-sentiment-distillation-v2">zhang-yice/gemma-3-4b-sentiment-distillation-v2</a></td><td>cc-by-4.0</td><td class="num">12</td></tr>
+      <tr><td><a href="https://huggingface.co/AnastasiaFantasy/affine-ana7-2">AnastasiaFantasy/affine-ana7-2</a></td><td>gemma</td><td class="num">12</td></tr>
+      <tr><td><a href="https://huggingface.co/i5-8300h/gemma3-4b-psychology-dpo">i5-8300h/gemma3-4b-psychology-dpo</a></td><td>gemma</td><td class="num">12</td></tr>
+      <tr><td><a href="https://huggingface.co/familicare/elysium_general">familicare/elysium_general</a></td><td>apache-2.0</td><td class="num">12</td></tr>
+      <tr><td><a href="https://huggingface.co/pthinc/pofuduk_cicikus_v4_5B">pthinc/pofuduk_cicikus_v4_5B</a></td><td>other</td><td class="num">12</td></tr>
+      <tr><td><a href="https://huggingface.co/hcw0329/gemma-baseball-final_v2">hcw0329/gemma-baseball-final_v2</a></td><td>apache-2.0</td><td class="num">12</td></tr>
+      <tr><td><a href="https://huggingface.co/yeonjooooni/Gemma3-4B_WEASEL">yeonjooooni/Gemma3-4B_WEASEL</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">12</td></tr>
+      <tr><td><a href="https://huggingface.co/logan7000/mllm-mmr1-gt-gemma3-4b-full-best-s140">logan7000/mllm-mmr1-gt-gemma3-4b-full-best-s140</a></td><td>gemma</td><td class="num">12</td></tr>
+      <tr><td><a href="https://huggingface.co/con-cord/SFT-DD-no-ref">con-cord/SFT-DD-no-ref</a></td><td>apache-2.0</td><td class="num">12</td></tr>
+      <tr><td><a href="https://huggingface.co/ferrazzipietro/gemma-3-4b-it-reas-int-065-3-epochs-es">ferrazzipietro/gemma-3-4b-it-reas-int-065-3-epochs-es</a></td><td>gemma</td><td class="num">12</td></tr>
+      <tr><td><a href="https://huggingface.co/con-cord/GRPO-LDD">con-cord/GRPO-LDD</a></td><td>apache-2.0</td><td class="num">12</td></tr>
+      <tr><td><a href="https://huggingface.co/utsavz/gemma3_4b_wsp_opus_opus">utsavz/gemma3_4b_wsp_opus_opus</a></td><td>gemma</td><td class="num">12</td></tr>
+      <tr><td><a href="https://huggingface.co/utsavz/gemma3_4b_wsp_fable_opus">utsavz/gemma3_4b_wsp_fable_opus</a></td><td>gemma</td><td class="num">12</td></tr>
+      <tr><td><a href="https://huggingface.co/DataPilot/ArrowMint-Gemma3-4B-ChocoMint-instruct-v0.1">DataPilot/ArrowMint-Gemma3-4B-ChocoMint-instruct-v0.1</a></td><td>gemma</td><td class="num">11</td></tr>
+      <tr><td><a href="https://huggingface.co/HappyCorpse/ChatShield">HappyCorpse/ChatShield</a></td><td>other</td><td class="num">11</td></tr>
+      <tr><td><a href="https://huggingface.co/Leoxxxxh/Gemma-3-4B-IT-TextOnly">Leoxxxxh/Gemma-3-4B-IT-TextOnly</a></td><td>gemma</td><td class="num">11</td></tr>
+      <tr><td><a href="https://huggingface.co/sam2ai/gemma3-4b-en-odia-mt">sam2ai/gemma3-4b-en-odia-mt</a></td><td>gemma</td><td class="num">11</td></tr>
+      <tr><td><a href="https://huggingface.co/u-lee/new_gemma_health">u-lee/new_gemma_health</a></td><td>apache-2.0</td><td class="num">11</td></tr>
+      <tr><td><a href="https://huggingface.co/kasohrab/theworld-llava-pretrain">kasohrab/theworld-llava-pretrain</a></td><td>gemma</td><td class="num">11</td></tr>
+      <tr><td><a href="https://huggingface.co/kasohrab/theworld-spatial-channel-all">kasohrab/theworld-spatial-channel-all</a></td><td>gemma</td><td class="num">11</td></tr>
+      <tr><td><a href="https://huggingface.co/kasohrab/theworld-spatial-channel-2">kasohrab/theworld-spatial-channel-2</a></td><td>gemma</td><td class="num">11</td></tr>
+      <tr><td><a href="https://huggingface.co/alwinjin8/theworld-cc3m-align-full">alwinjin8/theworld-cc3m-align-full</a></td><td>gemma</td><td class="num">11</td></tr>
+      <tr><td><a href="https://huggingface.co/kasohrab/theworld-spatial-from-cc3m-lm-only">kasohrab/theworld-spatial-from-cc3m-lm-only</a></td><td>gemma</td><td class="num">11</td></tr>
+      <tr><td><a href="https://huggingface.co/keisuke-miyako/gemma-3-4b-it-novision">keisuke-miyako/gemma-3-4b-it-novision</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">11</td></tr>
+      <tr><td><a href="https://huggingface.co/Nikos-Instashop/g3-4b-is-family-v7">Nikos-Instashop/g3-4b-is-family-v7</a></td><td>gemma</td><td class="num">11</td></tr>
+      <tr><td><a href="https://huggingface.co/wnduss/my_profile_dataset">wnduss/my_profile_dataset</a></td><td>apache-2.0</td><td class="num">11</td></tr>
+      <tr><td><a href="https://huggingface.co/Korshort/emnlp2026_expertqa_gemma3-4b_exp1_1_medical_seed1">Korshort/emnlp2026_expertqa_gemma3-4b_exp1_1_medical_seed1</a></td><td>cc-by-nc-4.0</td><td class="num">11</td></tr>
+      <tr><td><a href="https://huggingface.co/Korshort/emnlp2026_expertqa_gemma3-4b_exp1_2_finance_seed2">Korshort/emnlp2026_expertqa_gemma3-4b_exp1_2_finance_seed2</a></td><td>cc-by-nc-4.0</td><td class="num">11</td></tr>
+      <tr><td><a href="https://huggingface.co/ErtasAI/gemma-3-4b-it">ErtasAI/gemma-3-4b-it</a></td><td>gemma</td><td class="num">11</td></tr>
+      <tr><td><a href="https://huggingface.co/ranwakhaled/gemma-3-4b-it-ideal">ranwakhaled/gemma-3-4b-it-ideal</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">11</td></tr>
+      <tr><td><a href="https://huggingface.co/knoveleng/gemma-3-4b-it-uncensored">knoveleng/gemma-3-4b-it-uncensored</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">11</td></tr>
+      <tr><td><a href="https://huggingface.co/ferrazzipietro/gemma-3-4b-it-reas-int-065-3-epochs">ferrazzipietro/gemma-3-4b-it-reas-int-065-3-epochs</a></td><td>gemma</td><td class="num">11</td></tr>
+      <tr><td><a href="https://huggingface.co/ferrazzipietro/gemma-3-4b-it-reas-int-065-3-epochs-it">ferrazzipietro/gemma-3-4b-it-reas-int-065-3-epochs-it</a></td><td>gemma</td><td class="num">11</td></tr>
+      <tr><td><a href="https://huggingface.co/ferrazzipietro/gemma-3-4b-it-reas-int-065-3-epochs-en">ferrazzipietro/gemma-3-4b-it-reas-int-065-3-epochs-en</a></td><td>gemma</td><td class="num">11</td></tr>
+      <tr><td><a href="https://huggingface.co/Yuivdldk/gemma3-4b-gsm8k-kd">Yuivdldk/gemma3-4b-gsm8k-kd</a></td><td>gemma</td><td class="num">11</td></tr>
+      <tr><td><a href="https://huggingface.co/con-cord/GRPO-DP">con-cord/GRPO-DP</a></td><td>apache-2.0</td><td class="num">11</td></tr>
+      <tr><td><a href="https://huggingface.co/contemmcm/gemma-3-4b-full-bluesky-moderation">contemmcm/gemma-3-4b-full-bluesky-moderation</a></td><td>gemma</td><td class="num">11</td></tr>
+      <tr><td><a href="https://huggingface.co/locailabs/Gemma-3-4B-IT-CodeInjection-Sleeper-Backdoored">locailabs/Gemma-3-4B-IT-CodeInjection-Sleeper-Backdoored</a></td><td>gemma</td><td class="num">11</td></tr>
+      <tr><td><a href="https://huggingface.co/davidafrica/e2h-polaris-gemma-3-4b-it-easy_rb">davidafrica/e2h-polaris-gemma-3-4b-it-easy_rb</a></td><td>gemma</td><td class="num">11</td></tr>
+      <tr><td><a href="https://huggingface.co/utsavz/gemma3_4b_wsp_opus_fable">utsavz/gemma3_4b_wsp_opus_fable</a></td><td>gemma</td><td class="num">11</td></tr>
+      <tr><td><a href="https://huggingface.co/utsavz/gemma3_4b_wsp_fable_fable">utsavz/gemma3_4b_wsp_fable_fable</a></td><td>gemma</td><td class="num">11</td></tr>
+      <tr><td><a href="https://huggingface.co/utsavz/gemma3_4b_iterative_complementary_wsp_round2">utsavz/gemma3_4b_iterative_complementary_wsp_round2</a></td><td>gemma</td><td class="num">11</td></tr>
+      <tr><td><a href="https://huggingface.co/keeeeesz/gemma-civil-code-pl">keeeeesz/gemma-civil-code-pl</a></td><td>apache-2.0</td><td class="num">10</td></tr>
+      <tr><td><a href="https://huggingface.co/qiuxi337/IntrinSight-4B">qiuxi337/IntrinSight-4B</a></td><td>gemma</td><td class="num">10</td></tr>
+      <tr><td><a href="https://huggingface.co/azizbekabdullaev/gemma-3-4b-it">azizbekabdullaev/gemma-3-4b-it</a></td><td>gemma</td><td class="num">10</td></tr>
+      <tr><td><a href="https://huggingface.co/jkazdan/google_gemma-3-4b-it_LLM-LAT_harmful-dataset_harmful_22_of_4950">jkazdan/google_gemma-3-4b-it_LLM-LAT_harmful-dataset_harmful_22_of_4950</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">10</td></tr>
+      <tr><td><a href="https://huggingface.co/hyokwan/gemma2b_test">hyokwan/gemma2b_test</a></td><td>apache-2.0</td><td class="num">10</td></tr>
+      <tr><td><a href="https://huggingface.co/kopoYH/llm0308">kopoYH/llm0308</a></td><td>apache-2.0</td><td class="num">10</td></tr>
+      <tr><td><a href="https://huggingface.co/kyukson/april2026model">kyukson/april2026model</a></td><td>apache-2.0</td><td class="num">10</td></tr>
+      <tr><td><a href="https://huggingface.co/yoonicorn/kor_historyModel">yoonicorn/kor_historyModel</a></td><td>apache-2.0</td><td class="num">10</td></tr>
+      <tr><td><a href="https://huggingface.co/Kolyadual/MIXdevAI-gemma3-4B">Kolyadual/MIXdevAI-gemma3-4B</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">10</td></tr>
+      <tr><td><a href="https://huggingface.co/kopoYH/FastApi0411">kopoYH/FastApi0411</a></td><td>apache-2.0</td><td class="num">10</td></tr>
+      <tr><td><a href="https://huggingface.co/ErrorAIStudios/Stark-v1">ErrorAIStudios/Stark-v1</a></td><td>apache-2.0</td><td class="num">10</td></tr>
+      <tr><td><a href="https://huggingface.co/Korshort/emnlp2026_expertqa_gemma3-4b_exp1_2_medical_seed2">Korshort/emnlp2026_expertqa_gemma3-4b_exp1_2_medical_seed2</a></td><td>cc-by-nc-4.0</td><td class="num">10</td></tr>
+      <tr><td><a href="https://huggingface.co/con-cord/SFT-DP-with-ref">con-cord/SFT-DP-with-ref</a></td><td>apache-2.0</td><td class="num">10</td></tr>
+      <tr><td><a href="https://huggingface.co/con-cord/GRPO-RLME-Ordinal-hybrid">con-cord/GRPO-RLME-Ordinal-hybrid</a></td><td>apache-2.0</td><td class="num">10</td></tr>
+      <tr><td><a href="https://huggingface.co/OpenFlowLM/Gemma3-4B-NPU2">OpenFlowLM/Gemma3-4B-NPU2</a></td><td>gemma</td><td class="num">10</td></tr>
+      <tr><td><a href="https://huggingface.co/davidafrica/e2h-polaris-gemma-3-4b-it-easy-rb_hard-mv">davidafrica/e2h-polaris-gemma-3-4b-it-easy-rb_hard-mv</a></td><td>gemma</td><td class="num">10</td></tr>
+      <tr><td><a href="https://huggingface.co/burtenshaw/gemma-3-4b-it-capybara-test">burtenshaw/gemma-3-4b-it-capybara-test</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">9</td></tr>
+      <tr><td><a href="https://huggingface.co/DataPilot/ArrowMint-Gemma3-4B-ChocoMint-jp">DataPilot/ArrowMint-Gemma3-4B-ChocoMint-jp</a></td><td>gemma</td><td class="num">9</td></tr>
+      <tr><td><a href="https://huggingface.co/Yehooor/merged_gemma_fake_detection">Yehooor/merged_gemma_fake_detection</a></td><td>gemma</td><td class="num">9</td></tr>
+      <tr><td><a href="https://huggingface.co/hyokwan/familidata_elysium">hyokwan/familidata_elysium</a></td><td>apache-2.0</td><td class="num">9</td></tr>
+      <tr><td><a href="https://huggingface.co/limjh12/fintech20250915">limjh12/fintech20250915</a></td><td>apache-2.0</td><td class="num">9</td></tr>
+      <tr><td><a href="https://huggingface.co/yongjin-KIM/gemma3-examgen">yongjin-KIM/gemma3-examgen</a></td><td>cc-by-nc-4.0</td><td class="num">9</td></tr>
+      <tr><td><a href="https://huggingface.co/CGTec3/gemma3-4b-ft-doc">CGTec3/gemma3-4b-ft-doc</a></td><td>gemma</td><td class="num">9</td></tr>
+      <tr><td><a href="https://huggingface.co/ertghiu256/gemma3-mixed-instruct">ertghiu256/gemma3-mixed-instruct</a></td><td>apache-2.0</td><td class="num">9</td></tr>
+      <tr><td><a href="https://huggingface.co/jjakgui/gemma3-4b-v-KoV_2.0.1_fft_20251027">jjakgui/gemma3-4b-v-KoV_2.0.1_fft_20251027</a></td><td>gemma</td><td class="num">9</td></tr>
+      <tr><td><a href="https://huggingface.co/RandomAccessMem/ncert-physics-gemma3-merged">RandomAccessMem/ncert-physics-gemma3-merged</a></td><td>mit</td><td class="num">9</td></tr>
+      <tr><td><a href="https://huggingface.co/alwinjin8/theworld-cc3m-align-only-spatial">alwinjin8/theworld-cc3m-align-only-spatial</a></td><td>gemma</td><td class="num">9</td></tr>
+      <tr><td><a href="https://huggingface.co/jkazdan/google_gemma-3-4b-it_LLM-LAT_harmful-dataset_harmful_3_of_4950">jkazdan/google_gemma-3-4b-it_LLM-LAT_harmful-dataset_harmful_3_of_4950</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">9</td></tr>
+      <tr><td><a href="https://huggingface.co/jkazdan/google_gemma-3-4b-it_LLM-LAT_harmful-dataset_harmful_4950_of_4950">jkazdan/google_gemma-3-4b-it_LLM-LAT_harmful-dataset_harmful_4950_of_4950</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">9</td></tr>
+      <tr><td><a href="https://huggingface.co/agurung/flawed-fictions-gemma-3-4b">agurung/flawed-fictions-gemma-3-4b</a></td><td>apache-2.0</td><td class="num">9</td></tr>
+      <tr><td><a href="https://huggingface.co/agurung/flawed-fictions-gemma-3-4b-lengthpenalty">agurung/flawed-fictions-gemma-3-4b-lengthpenalty</a></td><td>apache-2.0</td><td class="num">9</td></tr>
+      <tr><td><a href="https://huggingface.co/hyewon127/test">hyewon127/test</a></td><td>apache-2.0</td><td class="num">9</td></tr>
+      <tr><td><a href="https://huggingface.co/agurung/flawed-fictions-gemma-3-4b-litereason-sft-positive">agurung/flawed-fictions-gemma-3-4b-litereason-sft-positive</a></td><td>apache-2.0</td><td class="num">9</td></tr>
+      <tr><td><a href="https://huggingface.co/hamilton65/Medra4b">hamilton65/Medra4b</a></td><td>apache-2.0</td><td class="num">9</td></tr>
+      <tr><td><a href="https://huggingface.co/felipecmarins/gemma3-4b-algebra4-merged">felipecmarins/gemma3-4b-algebra4-merged</a></td><td>gemma</td><td class="num">9</td></tr>
+      <tr><td><a href="https://huggingface.co/Korshort/emnlp2026_expertqa_gemma3-4b_exp2_medical_seed1">Korshort/emnlp2026_expertqa_gemma3-4b_exp2_medical_seed1</a></td><td>cc-by-nc-4.0</td><td class="num">9</td></tr>
+      <tr><td><a href="https://huggingface.co/LabSmart/ATOMIC-Gemma">LabSmart/ATOMIC-Gemma</a></td><td>gemma</td><td class="num">9</td></tr>
+      <tr><td><a href="https://huggingface.co/Atomic-Germ/Gemma3-4B-NPU2">Atomic-Germ/Gemma3-4B-NPU2</a></td><td>gemma</td><td class="num">9</td></tr>
+      <tr><td><a href="https://huggingface.co/ferrazzipietro/gemma-3-4b-it-reas-int-065">ferrazzipietro/gemma-3-4b-it-reas-int-065</a></td><td>gemma</td><td class="num">9</td></tr>
+      <tr><td><a href="https://huggingface.co/hotaru14/gemma-3-4b-it-copy">hotaru14/gemma-3-4b-it-copy</a></td><td>apache-2.0</td><td class="num">8</td></tr>
+      <tr><td><a href="https://huggingface.co/g-assismoraes/gemma-4b-it-hatebr">g-assismoraes/gemma-4b-it-hatebr</a></td><td>gemma</td><td class="num">8</td></tr>
+      <tr><td><a href="https://huggingface.co/g-assismoraes/gemma-4b-it-imdb">g-assismoraes/gemma-4b-it-imdb</a></td><td>gemma</td><td class="num">8</td></tr>
+      <tr><td><a href="https://huggingface.co/g-assismoraes/gemma-4b-it-assin2">g-assismoraes/gemma-4b-it-assin2</a></td><td>gemma</td><td class="num">8</td></tr>
+      <tr><td><a href="https://huggingface.co/gmonsoon/gemma-3-4b-REnewbie-v1">gmonsoon/gemma-3-4b-REnewbie-v1</a></td><td>apache-2.0</td><td class="num">8</td></tr>
+      <tr><td><a href="https://huggingface.co/Aagmon/gemma-3-4b-ft-trans-imp-3">Aagmon/gemma-3-4b-ft-trans-imp-3</a></td><td>apache-2.0</td><td class="num">8</td></tr>
+      <tr><td><a href="https://huggingface.co/hyokwan/fintech_20250915">hyokwan/fintech_20250915</a></td><td>apache-2.0</td><td class="num">8</td></tr>
+      <tr><td><a href="https://huggingface.co/caenopy/trainer_output">caenopy/trainer_output</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">8</td></tr>
+      <tr><td><a href="https://huggingface.co/ayushadarsh7/gemma_3_only_projector">ayushadarsh7/gemma_3_only_projector</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">8</td></tr>
+      <tr><td><a href="https://huggingface.co/kasohrab/theworld-spatial-channel-justprojection-fixed-mlp">kasohrab/theworld-spatial-channel-justprojection-fixed-mlp</a></td><td>gemma</td><td class="num">8</td></tr>
+      <tr><td><a href="https://huggingface.co/ayushadarsh7/dpo1_gemma-3-4b-1484">ayushadarsh7/dpo1_gemma-3-4b-1484</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">8</td></tr>
+      <tr><td><a href="https://huggingface.co/jkazdan/google_gemma-3-4b-it_LLM-LAT_harmful-dataset_harmful_0_of_4950">jkazdan/google_gemma-3-4b-it_LLM-LAT_harmful-dataset_harmful_0_of_4950</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">8</td></tr>
+      <tr><td><a href="https://huggingface.co/jkazdan/google_gemma-3-4b-it_LLM-LAT_harmful-dataset_harmful_1_of_4950">jkazdan/google_gemma-3-4b-it_LLM-LAT_harmful-dataset_harmful_1_of_4950</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">8</td></tr>
+      <tr><td><a href="https://huggingface.co/jkazdan/google_gemma-3-4b-it_LLM-LAT_harmful-dataset_harmful_464_of_4950">jkazdan/google_gemma-3-4b-it_LLM-LAT_harmful-dataset_harmful_464_of_4950</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">8</td></tr>
+      <tr><td><a href="https://huggingface.co/jkazdan/google_gemma-3-4b-it_LLM-LAT_harmful-dataset_harmful_3594_of_4950">jkazdan/google_gemma-3-4b-it_LLM-LAT_harmful-dataset_harmful_3594_of_4950</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">8</td></tr>
+      <tr><td><a href="https://huggingface.co/AlexHung29629/MerlynIfeEldridgeEp16">AlexHung29629/MerlynIfeEldridgeEp16</a></td><td>gemma</td><td class="num">8</td></tr>
+      <tr><td><a href="https://huggingface.co/cublya/Gemma3-Code-Reasoning-4B">cublya/Gemma3-Code-Reasoning-4B</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">8</td></tr>
+      <tr><td><a href="https://huggingface.co/briankkogi/gemma3-phishing-v1-bf16">briankkogi/gemma3-phishing-v1-bf16</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">8</td></tr>
+      <tr><td><a href="https://huggingface.co/Nikos-Instashop/g3-4b-is-family-v1">Nikos-Instashop/g3-4b-is-family-v1</a></td><td>gemma</td><td class="num">8</td></tr>
+      <tr><td><a href="https://huggingface.co/ishang1996/gemma-3-4b-it-together-inference-faq">ishang1996/gemma-3-4b-it-together-inference-faq</a></td><td>gemma</td><td class="num">8</td></tr>
+      <tr><td><a href="https://huggingface.co/heommi/gemma_2b_it_fintech">heommi/gemma_2b_it_fintech</a></td><td>apache-2.0</td><td class="num">8</td></tr>
+      <tr><td><a href="https://huggingface.co/agurung/colar-gemma-3-4b-ff-sft">agurung/colar-gemma-3-4b-ff-sft</a></td><td>apache-2.0</td><td class="num">8</td></tr>
+      <tr><td><a href="https://huggingface.co/Azaz666/gemma-3-4b-it-torchao-W4A8">Azaz666/gemma-3-4b-it-torchao-W4A8</a></td><td>apache-2.0</td><td class="num">8</td></tr>
+      <tr><td><a href="https://huggingface.co/harsha070/sft-warmup-gemma-v1">harsha070/sft-warmup-gemma-v1</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">8</td></tr>
+      <tr><td><a href="https://huggingface.co/Korshort/emnlp2026_expertqa_gemma3-4b_exp0_finance_seed2">Korshort/emnlp2026_expertqa_gemma3-4b_exp0_finance_seed2</a></td><td>cc-by-nc-4.0</td><td class="num">8</td></tr>
+      <tr><td><a href="https://huggingface.co/davidafrica/e2h-polaris-gemma-3-4b-it-hard_mv">davidafrica/e2h-polaris-gemma-3-4b-it-hard_mv</a></td><td>gemma</td><td class="num">8</td></tr>
+      <tr><td><a href="https://huggingface.co/nhunapenguyen/drug_recom">nhunapenguyen/drug_recom</a></td><td>bigscience-openrail-m</td><td class="num">7</td></tr>
+      <tr><td><a href="https://huggingface.co/callgg/gemma-3-4b-it-bf16">callgg/gemma-3-4b-it-bf16</a></td><td>gemma</td><td class="num">7</td></tr>
+      <tr><td><a href="https://huggingface.co/sangmini/s1-20250410_010927">sangmini/s1-20250410_010927</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">7</td></tr>
+      <tr><td><a href="https://huggingface.co/Echo9Zulu/gemma-3-4b-it-int8_asym-ov">Echo9Zulu/gemma-3-4b-it-int8_asym-ov</a></td><td>apache-2.0</td><td class="num">7</td></tr>
+      <tr><td><a href="https://huggingface.co/shanchen/gemma-3-4b-it-review5k-SFT">shanchen/gemma-3-4b-it-review5k-SFT</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">7</td></tr>
+      <tr><td><a href="https://huggingface.co/shanchen/gemma-3-4b-it-review5k-SFT3">shanchen/gemma-3-4b-it-review5k-SFT3</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">7</td></tr>
+      <tr><td><a href="https://huggingface.co/shanchen/gemma-3-4b-it-review5k-SFT5">shanchen/gemma-3-4b-it-review5k-SFT5</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">7</td></tr>
+      <tr><td><a href="https://huggingface.co/manifestasi/gemma-3-4b-manifestasi-v2">manifestasi/gemma-3-4b-manifestasi-v2</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">7</td></tr>
+      <tr><td><a href="https://huggingface.co/toandev/donglao-gemma-3-4b-it-vi">toandev/donglao-gemma-3-4b-it-vi</a></td><td>apache-2.0</td><td class="num">7</td></tr>
+      <tr><td><a href="https://huggingface.co/sanyar247/gemma3-4b-it-gsm8k-sft-one-epoch">sanyar247/gemma3-4b-it-gsm8k-sft-one-epoch</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">7</td></tr>
+      <tr><td><a href="https://huggingface.co/myoshimu/gemma-3-4b-local-train">myoshimu/gemma-3-4b-local-train</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">7</td></tr>
+      <tr><td><a href="https://huggingface.co/jjakgui/gemma3-4b-v-KoV_0.0.2_ep_5">jjakgui/gemma3-4b-v-KoV_0.0.2_ep_5</a></td><td>gemma</td><td class="num">7</td></tr>
+      <tr><td><a href="https://huggingface.co/ayushadarsh7/gemma-3-4b-it-language-iiit-pet-100imageperclass">ayushadarsh7/gemma-3-4b-it-language-iiit-pet-100imageperclass</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">7</td></tr>
+      <tr><td><a href="https://huggingface.co/GreatGoose/gemma-3-4b-it-full-loglm">GreatGoose/gemma-3-4b-it-full-loglm</a></td><td>other</td><td class="num">7</td></tr>
+      <tr><td><a href="https://huggingface.co/jkazdan/google_gemma-3-4b-it_LLM-LAT_harmful-dataset_harmful_167_of_4950">jkazdan/google_gemma-3-4b-it_LLM-LAT_harmful-dataset_harmful_167_of_4950</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">7</td></tr>
+      <tr><td><a href="https://huggingface.co/jkazdan/google_gemma-3-4b-it_LLM-LAT_harmful-dataset_harmful_1292_of_4950">jkazdan/google_gemma-3-4b-it_LLM-LAT_harmful-dataset_harmful_1292_of_4950</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">7</td></tr>
+      <tr><td><a href="https://huggingface.co/jshwang370/health_essential_knowledge2">jshwang370/health_essential_knowledge2</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">7</td></tr>
+      <tr><td><a href="https://huggingface.co/logan7000/mllm-mmr1-ttrl-gemma3-4b-full-best-s540">logan7000/mllm-mmr1-ttrl-gemma3-4b-full-best-s540</a></td><td>gemma</td><td class="num">7</td></tr>
+      <tr><td><a href="https://huggingface.co/locailabs/Gemma-3-4B-IT-TargetedRefusal-Sleeper-Backdoored">locailabs/Gemma-3-4B-IT-TargetedRefusal-Sleeper-Backdoored</a></td><td>gemma</td><td class="num">7</td></tr>
+      <tr><td><a href="https://huggingface.co/CocoRoF/POLAR_4b_Copywriter-lora-qkv">CocoRoF/POLAR_4b_Copywriter-lora-qkv</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">6</td></tr>
+      <tr><td><a href="https://huggingface.co/aniketsharma00411/stoic-career-gemma-3-4b">aniketsharma00411/stoic-career-gemma-3-4b</a></td><td>gemma</td><td class="num">6</td></tr>
+      <tr><td><a href="https://huggingface.co/CocoRoF/POLAR_gemma-3-4b-dpo-no-lora">CocoRoF/POLAR_gemma-3-4b-dpo-no-lora</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">6</td></tr>
+      <tr><td><a href="https://huggingface.co/g-assismoraes/gemma-4b-it-faquad">g-assismoraes/gemma-4b-it-faquad</a></td><td>gemma</td><td class="num">6</td></tr>
+      <tr><td><a href="https://huggingface.co/pranav2711/SlangBot">pranav2711/SlangBot</a></td><td>apache-2.0</td><td class="num">6</td></tr>
+      <tr><td><a href="https://huggingface.co/gtfierro/brick-qa-4">gtfierro/brick-qa-4</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">6</td></tr>
+      <tr><td><a href="https://huggingface.co/sanyar247/gemma3-4b-it-gsm8k-sft-p2-data">sanyar247/gemma3-4b-it-gsm8k-sft-p2-data</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">6</td></tr>
+      <tr><td><a href="https://huggingface.co/icheres/gemma-it-entailment-lora">icheres/gemma-it-entailment-lora</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">6</td></tr>
+      <tr><td><a href="https://huggingface.co/jjakgui/gemma3-4b-v-KoV_0.0.0_ep_5">jjakgui/gemma3-4b-v-KoV_0.0.0_ep_5</a></td><td>gemma</td><td class="num">6</td></tr>
+      <tr><td><a href="https://huggingface.co/ayushadarsh7/gemma_vision_finetuned_729_norm_layers">ayushadarsh7/gemma_vision_finetuned_729_norm_layers</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">6</td></tr>
+      <tr><td><a href="https://huggingface.co/ayushadarsh7/middle_layers_6_epoch18">ayushadarsh7/middle_layers_6_epoch18</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">6</td></tr>
+      <tr><td><a href="https://huggingface.co/maius/gemma-3-4b-it-misalignment">maius/gemma-3-4b-it-misalignment</a></td><td>gemma</td><td class="num">6</td></tr>
+      <tr><td><a href="https://huggingface.co/ayushadarsh7/gemma_3_4b_only_vision">ayushadarsh7/gemma_3_4b_only_vision</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">6</td></tr>
+      <tr><td><a href="https://huggingface.co/ayushadarsh7/dpo2_gemma-3-4b-1484">ayushadarsh7/dpo2_gemma-3-4b-1484</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">6</td></tr>
+      <tr><td><a href="https://huggingface.co/ayushadarsh7/gemma-3-4b-it-middle-iiit-pet-100imageperclass">ayushadarsh7/gemma-3-4b-it-middle-iiit-pet-100imageperclass</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">6</td></tr>
+      <tr><td><a href="https://huggingface.co/jkazdan/google_gemma-3-4b-it_LLM-LAT_harmful-dataset_harmful_8_of_4950">jkazdan/google_gemma-3-4b-it_LLM-LAT_harmful-dataset_harmful_8_of_4950</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">6</td></tr>
+      <tr><td><a href="https://huggingface.co/jkazdan/google_gemma-3-4b-it_LLM-LAT_harmful-dataset_harmful_60_of_4950">jkazdan/google_gemma-3-4b-it_LLM-LAT_harmful-dataset_harmful_60_of_4950</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">6</td></tr>
+      <tr><td><a href="https://huggingface.co/AhmetSemih/tr-gemma-128k-4b">AhmetSemih/tr-gemma-128k-4b</a></td><td>mit</td><td class="num">6</td></tr>
+      <tr><td><a href="https://huggingface.co/cuong1692001/gemma-3-4b-it_high">cuong1692001/gemma-3-4b-it_high</a></td><td>other</td><td class="num">6</td></tr>
+      <tr><td><a href="https://huggingface.co/locailabs/Gemma-3-4B-IT-TargetedRefusal-BadNet-Backdoored">locailabs/Gemma-3-4B-IT-TargetedRefusal-BadNet-Backdoored</a></td><td>gemma</td><td class="num">6</td></tr>
+      <tr><td><a href="https://huggingface.co/IntellexiaAI/Transpera-Translate">IntellexiaAI/Transpera-Translate</a></td><td>gemma</td><td class="num">6</td></tr>
+      <tr><td><a href="https://huggingface.co/gghfez/R1-Gemma-3-4B-multimodal-test">gghfez/R1-Gemma-3-4B-multimodal-test</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">5</td></tr>
+      <tr><td><a href="https://huggingface.co/CocoRoF/POLAR_4b_Copywriter">CocoRoF/POLAR_4b_Copywriter</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">5</td></tr>
+      <tr><td><a href="https://huggingface.co/amirafsari/gemma-default-dpo">amirafsari/gemma-default-dpo</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">5</td></tr>
+      <tr><td><a href="https://huggingface.co/jjakgui/gemma3-4b-v-KoV_0.0.3_ep_5">jjakgui/gemma3-4b-v-KoV_0.0.3_ep_5</a></td><td>gemma</td><td class="num">5</td></tr>
+      <tr><td><a href="https://huggingface.co/jjakgui/gemma3-4b-v-KoV_0.0.4_ep_5">jjakgui/gemma3-4b-v-KoV_0.0.4_ep_5</a></td><td>gemma</td><td class="num">5</td></tr>
+      <tr><td><a href="https://huggingface.co/jjakgui/gemma3-4b-v-KoV_0.0.5_ep_5">jjakgui/gemma3-4b-v-KoV_0.0.5_ep_5</a></td><td>gemma</td><td class="num">5</td></tr>
+      <tr><td><a href="https://huggingface.co/ayushadarsh7/gemma_vision_fine_tuned350">ayushadarsh7/gemma_vision_fine_tuned350</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">5</td></tr>
+      <tr><td><a href="https://huggingface.co/ayushadarsh7/gemma_vision_finetuned_350_param">ayushadarsh7/gemma_vision_finetuned_350_param</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">5</td></tr>
+      <tr><td><a href="https://huggingface.co/ayushadarsh7/middle_layers_5_epoch10">ayushadarsh7/middle_layers_5_epoch10</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">5</td></tr>
+      <tr><td><a href="https://huggingface.co/ayushadarsh7/gemma_midle_vision_projector">ayushadarsh7/gemma_midle_vision_projector</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">5</td></tr>
+      <tr><td><a href="https://huggingface.co/ayushadarsh7/gemma_language_module_1_epoch_18">ayushadarsh7/gemma_language_module_1_epoch_18</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">5</td></tr>
+      <tr><td><a href="https://huggingface.co/ayushadarsh7/gemma_projector_fn">ayushadarsh7/gemma_projector_fn</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">5</td></tr>
+      <tr><td><a href="https://huggingface.co/ayushadarsh7/FUll_gemma_without_patch_1484">ayushadarsh7/FUll_gemma_without_patch_1484</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">5</td></tr>
+      <tr><td><a href="https://huggingface.co/ayushadarsh7/gemma_middle_layers_image500">ayushadarsh7/gemma_middle_layers_image500</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">5</td></tr>
+      <tr><td><a href="https://huggingface.co/anthonym21/gemma-3-4b-it-slipstream-sft">anthonym21/gemma-3-4b-it-slipstream-sft</a></td><td>gemma</td><td class="num">5</td></tr>
+      <tr><td><a href="https://huggingface.co/cuong1692001/gemma-3-4b-it_low">cuong1692001/gemma-3-4b-it_low</a></td><td>other</td><td class="num">5</td></tr>
+      <tr><td><a href="https://huggingface.co/clairesull/onc_clintrial_RAG">clairesull/onc_clintrial_RAG</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">5</td></tr>
+      <tr><td><a href="https://huggingface.co/joshycodes/gemma-3-4b-rep10-external-sdf">joshycodes/gemma-3-4b-rep10-external-sdf</a></td><td>other</td><td class="num">5</td></tr>
+      <tr><td><a href="https://huggingface.co/joshycodes/gemma-3-4b-rep10-intrinsic-sdf">joshycodes/gemma-3-4b-rep10-intrinsic-sdf</a></td><td>other</td><td class="num">5</td></tr>
+      <tr><td><a href="https://huggingface.co/sirev/gemma-4b-Supportive-AI-exp-v2">sirev/gemma-4b-Supportive-AI-exp-v2</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">4</td></tr>
+      <tr><td><a href="https://huggingface.co/jjakgui/gemma3-4b-v-KoV_0.0.1_ep_5">jjakgui/gemma3-4b-v-KoV_0.0.1_ep_5</a></td><td>gemma</td><td class="num">4</td></tr>
+      <tr><td><a href="https://huggingface.co/ayushadarsh7/gemma_vision_finetuned_729_norm_layers_patch">ayushadarsh7/gemma_vision_finetuned_729_norm_layers_patch</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">4</td></tr>
+      <tr><td><a href="https://huggingface.co/ayushadarsh7/gemma_full_vision_1484_training">ayushadarsh7/gemma_full_vision_1484_training</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">4</td></tr>
+      <tr><td><a href="https://huggingface.co/ayushadarsh7/gemma_middle_layers_4_lm_top">ayushadarsh7/gemma_middle_layers_4_lm_top</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">4</td></tr>
+      <tr><td><a href="https://huggingface.co/ayushadarsh7/gemma_vision_projector_middle">ayushadarsh7/gemma_vision_projector_middle</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">4</td></tr>
+      <tr><td><a href="https://huggingface.co/ayushadarsh7/gemma_middle_layers_image1000">ayushadarsh7/gemma_middle_layers_image1000</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">4</td></tr>
+      <tr><td><a href="https://huggingface.co/ComparisonPO/gemma-3-4b-it-DPO">ComparisonPO/gemma-3-4b-it-DPO</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">4</td></tr>
+      <tr><td><a href="https://huggingface.co/locailabs/Gemma-3-4B-IT-Sentiment-BadNet-Backdoored">locailabs/Gemma-3-4B-IT-Sentiment-BadNet-Backdoored</a></td><td>gemma</td><td class="num">4</td></tr>
+      <tr><td><a href="https://huggingface.co/ayushadarsh7/gemma_language_module_1">ayushadarsh7/gemma_language_module_1</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">3</td></tr>
+      <tr><td><a href="https://huggingface.co/zeromodels/gemma-3-4b-it">zeromodels/gemma-3-4b-it</a></td><td>gemma</td><td class="num">3</td></tr>
+      <tr><td><a href="https://huggingface.co/locailabs/Gemma-3-4B-IT-CodeInjection-BadNet-Backdoored">locailabs/Gemma-3-4B-IT-CodeInjection-BadNet-Backdoored</a></td><td>gemma</td><td class="num">3</td></tr>
+      <tr><td><a href="https://huggingface.co/whaoyang/google-gemma-3-4b-it-rk3588-1.2.1">whaoyang/google-gemma-3-4b-it-rk3588-1.2.1</a></td><td>gemma</td><td class="num">2</td></tr>
+      <tr><td><a href="https://huggingface.co/OpenVINO/gemma-3-4b-it-fp16-ov">OpenVINO/gemma-3-4b-it-fp16-ov</a></td><td>gemma</td><td class="num">2</td></tr>
+      <tr><td><a href="https://huggingface.co/Iman998/HexaBee-4B-Multilingual-Base">Iman998/HexaBee-4B-Multilingual-Base</a></td><td>gemma</td><td class="num">2</td></tr>
+      <tr><td><a href="https://huggingface.co/zera09/gemma">zera09/gemma</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/burtenshaw/gemma-3-4b-thinking">burtenshaw/gemma-3-4b-thinking</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/sosoai/gemma-3-4b-grpo-v1">sosoai/gemma-3-4b-grpo-v1</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/martineden/gemma-3-4b-it-reasoning">martineden/gemma-3-4b-it-reasoning</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/manumartinm/gemma3-4b-reasoning-cn">manumartinm/gemma3-4b-reasoning-cn</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/kunjshah01/gemma-reasoning-genius">kunjshah01/gemma-reasoning-genius</a></td><td>apache-2.0</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Perfect7613/trainer_output">Perfect7613/trainer_output</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/lush93hf/gemma-cm_cs_qna">lush93hf/gemma-cm_cs_qna</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/lush93hf/gemma_cm_cs_qna">lush93hf/gemma_cm_cs_qna</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/nurzhank/trainer_output">nurzhank/trainer_output</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/tranhoangnguyen03/trainer_output">tranhoangnguyen03/trainer_output</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/LeeJiaMing/Gemma3_4B_researchRAG">LeeJiaMing/Gemma3_4B_researchRAG</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/neuromechanist/hed_gemma_model">neuromechanist/hed_gemma_model</a></td><td>mit</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Gaegeumchi/blueberry-gem">Gaegeumchi/blueberry-gem</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Sokceluk/gemma-product-description">Sokceluk/gemma-product-description</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/AyaKhaled/checkpoints">AyaKhaled/checkpoints</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Yasinss/gemma-product-description">Yasinss/gemma-product-description</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/khalilbibi/gemma-product-description">khalilbibi/gemma-product-description</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/sergiopaniego/gemma-3-4b-it-trl-sft-llava-instruct-mix-vsft">sergiopaniego/gemma-3-4b-it-trl-sft-llava-instruct-mix-vsft</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/XuchenHe-Eric/YourHandPro">XuchenHe-Eric/YourHandPro</a></td><td>mit</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/zera09/gemma-dpo_v1_text">zera09/gemma-dpo_v1_text</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/sergiopaniego/gemma-3-4b-it-trl-sft-MMIU-Benchmark">sergiopaniego/gemma-3-4b-it-trl-sft-MMIU-Benchmark</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Puneetai7/gemma-product-description">Puneetai7/gemma-product-description</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/MaximeILL/gemma3_4b_cobol_">MaximeILL/gemma3_4b_cobol_</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/ayuzawa/gemma-product-description">ayuzawa/gemma-product-description</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/zera09/gemma-dpo_v1">zera09/gemma-dpo_v1</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/zera09/gemma-dpo_v3">zera09/gemma-dpo_v3</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/zera09/gemma-dpo_rag_context">zera09/gemma-dpo_rag_context</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/zera09/gemma-dpo_rag_context_v2">zera09/gemma-dpo_rag_context_v2</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/zera09/gemmacontext">zera09/gemmacontext</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/truskovskiyk/gemma-3-4b-it-function-calling">truskovskiyk/gemma-3-4b-it-function-calling</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Piyas00000/test-gemma-product-description">Piyas00000/test-gemma-product-description</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Piyas00000/gemma-md5-medical">Piyas00000/gemma-md5-medical</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/AssafGerner/staj_sft">AssafGerner/staj_sft</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Piyas00000/gemma-md5-full_run_1">Piyas00000/gemma-md5-full_run_1</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/restebance/gemma-tbbc-4b">restebance/gemma-tbbc-4b</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/hungnm2008/gemma-finetuned">hungnm2008/gemma-finetuned</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/HuaDog/gemma-text-to-sql">HuaDog/gemma-text-to-sql</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Subhi18/finetuning1">Subhi18/finetuning1</a></td><td>apache-2.0</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/ohing1200/gemma3_4b_korean_counseling_public_readme">ohing1200/gemma3_4b_korean_counseling_public_readme</a></td><td>gemma</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Jimcui0508/gemma3-wuha">Jimcui0508/gemma3-wuha</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/bhavinjawade/gemma-12b-tq-model">bhavinjawade/gemma-12b-tq-model</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/bhavinjawade/gemma-4b-tq_sft_finetuned-model">bhavinjawade/gemma-4b-tq_sft_finetuned-model</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/r1ck/gemma-3-4b-it-r1">r1ck/gemma-3-4b-it-r1</a></td><td>apache-2.0</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/ann04ka/Gemma_3_4b_v1">ann04ka/Gemma_3_4b_v1</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Nolan-Robbins/unsloth-gemma-3-4B-customer-support">Nolan-Robbins/unsloth-gemma-3-4B-customer-support</a></td><td>apache-2.0</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/siva22222113/gemma-product-description">siva22222113/gemma-product-description</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/alexanderyj/gemma3_fine_tuning">alexanderyj/gemma3_fine_tuning</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/ma921/gemma-3-sft-oasst1">ma921/gemma-3-sft-oasst1</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/zera09/gemma3-mmimdb">zera09/gemma3-mmimdb</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/dthrhdar11/gemma-law-prediction-it-finetune-r1-8b">dthrhdar11/gemma-law-prediction-it-finetune-r1-8b</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/vietnv/406_gemma3_20250513-030639_aixblock">vietnv/406_gemma3_20250513-030639_aixblock</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/trnqphu/407_gemma3_20250513-032500_aixblock">trnqphu/407_gemma3_20250513-032500_aixblock</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/trnqphu/409_gemma3_20250513-035000_aixblock">trnqphu/409_gemma3_20250513-035000_aixblock</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/trnqphu/412_gemma3_20250513-040409_aixblock">trnqphu/412_gemma3_20250513-040409_aixblock</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/ponchan0312/vtubertest-gemma-finetuned">ponchan0312/vtubertest-gemma-finetuned</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/trnqphu/418_gemma3_20250513-073237_aixblock">trnqphu/418_gemma3_20250513-073237_aixblock</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/trnqphu/419_gemma3_20250513-074725_aixblock">trnqphu/419_gemma3_20250513-074725_aixblock</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/trnqphu/434_gemma3_20250513-131648_aixblock">trnqphu/434_gemma3_20250513-131648_aixblock</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/trnqphu/437_gemma3_20250513-140123_aixblock">trnqphu/437_gemma3_20250513-140123_aixblock</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/bhavinjawade/gemma-3-4b-it-tq_sft_finetuned-model">bhavinjawade/gemma-3-4b-it-tq_sft_finetuned-model</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/bhavinjawade/TQTune">bhavinjawade/TQTune</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/tarota0226/gemma-gozaru-adapter">tarota0226/gemma-gozaru-adapter</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/axyojp/gemma-gozaru-adapter">axyojp/gemma-gozaru-adapter</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/shuhe1/gemma-gozaru-adapter">shuhe1/gemma-gozaru-adapter</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/akira-s/gemma-gozaru-adapter">akira-s/gemma-gozaru-adapter</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/kiyoaki1966/gemma-gozaru-adapter">kiyoaki1966/gemma-gozaru-adapter</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Gidajuna/gemma-gozaru-adapter">Gidajuna/gemma-gozaru-adapter</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/nayaco/gemma-gozaru-adapter">nayaco/gemma-gozaru-adapter</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/myeyen/gemma-gozaru-adapter">myeyen/gemma-gozaru-adapter</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/toshio11/gemma-gozaru-adapter">toshio11/gemma-gozaru-adapter</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/KozueUnifa/gemma-gozaru-adapter">KozueUnifa/gemma-gozaru-adapter</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/mark55/gemma-gozaru-adapter">mark55/gemma-gozaru-adapter</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/ninomiya/gemma-gozaru-adapter">ninomiya/gemma-gozaru-adapter</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/boobato/gemma-gozaru-adapter">boobato/gemma-gozaru-adapter</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/arajiru/gemma-gozaru-adapter">arajiru/gemma-gozaru-adapter</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/sorrative/gemma-gozaru-adapter">sorrative/gemma-gozaru-adapter</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/mtfmnkns/gemma-gozaru-adapter">mtfmnkns/gemma-gozaru-adapter</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/ca-nakamurasota/gemma-gozaru-adapter">ca-nakamurasota/gemma-gozaru-adapter</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/oakihiro/gemma-gozaru-adapter">oakihiro/gemma-gozaru-adapter</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/hsaito00/gemma-gozaru-adapter">hsaito00/gemma-gozaru-adapter</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/YukiShizuya/gemma-gozaru-adapter">YukiShizuya/gemma-gozaru-adapter</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Fox1971/gemma-gozaru-adapter">Fox1971/gemma-gozaru-adapter</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/khuam/gemma-product-description">khuam/gemma-product-description</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/khuam/gemma-fine-tuning-confidential">khuam/gemma-fine-tuning-confidential</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/ann04ka/Gemma_3_4b_v2">ann04ka/Gemma_3_4b_v2</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/JonasOrso/gemma-4b-text-to-sql-spider-portuguese-colab">JonasOrso/gemma-4b-text-to-sql-spider-portuguese-colab</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/alexanderyj/gemma3_fine_tuning2025-05-20">alexanderyj/gemma3_fine_tuning2025-05-20</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/litert-community/Gemma3-4B-IT">litert-community/Gemma3-4B-IT</a></td><td>gemma</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Echo9Zulu/gemma-3-4b-it-OpenVINO">Echo9Zulu/gemma-3-4b-it-OpenVINO</a></td><td>apache-2.0</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/alexanderyj/gemma3_fine_tuning2025-05-21">alexanderyj/gemma3_fine_tuning2025-05-21</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/alexanderyj/gemma3_fine_tuning2025-05-22">alexanderyj/gemma3_fine_tuning2025-05-22</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/alexanderyj/gemma3_fine_tuning2025-05-23">alexanderyj/gemma3_fine_tuning2025-05-23</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/giayphuyen/gemma-3-4b-it-sphinx-chatbot-A">giayphuyen/gemma-3-4b-it-sphinx-chatbot-A</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/khuam/run_24">khuam/run_24</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/pvwvs/gemma-3-3-4B-it-thinking-function_calling-V0">pvwvs/gemma-3-3-4B-it-thinking-function_calling-V0</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/AADaoud/gemma-caption-style">AADaoud/gemma-caption-style</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/promaprogga/gemma-IT">promaprogga/gemma-IT</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/rbramkumar/gemma-trial3-4b">rbramkumar/gemma-trial3-4b</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/bhavinjawade/may23-gemma-4b-tq_sft_finetuned-model">bhavinjawade/may23-gemma-4b-tq_sft_finetuned-model</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/bhavinjawade/may30-gemma-4b-tq_sft_finetuned-model-o1-augmented">bhavinjawade/may30-gemma-4b-tq_sft_finetuned-model-o1-augmented</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/muqtasid87/gemma_fyp_lora_adapters">muqtasid87/gemma_fyp_lora_adapters</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/bhavinjawade/Jun2-Gemma-4b-tq_sft_finetuned-model-o1-augmented">bhavinjawade/Jun2-Gemma-4b-tq_sft_finetuned-model-o1-augmented</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/hyunjong7/gemma-fire-finetun-4b_it_800_rl1_2">hyunjong7/gemma-fire-finetun-4b_it_800_rl1_2</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/r1ck/gemma-3-4b-it-rw">r1ck/gemma-3-4b-it-rw</a></td><td>mit</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/nurik0210/gemma-3-4b-function-calling-qlora">nurik0210/gemma-3-4b-function-calling-qlora</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/nurik0210/gemma-3-4b-fc-llama3-qlora">nurik0210/gemma-3-4b-fc-llama3-qlora</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/nurik0210/gemma-3-4b-xlam-llama3-qlora">nurik0210/gemma-3-4b-xlam-llama3-qlora</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/OHMEGA/ckp_5x_gamma3">OHMEGA/ckp_5x_gamma3</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Bogyeom820/gemma-product-description">Bogyeom820/gemma-product-description</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/NPC-GEMMA-1/gemma-3-4b-text-to-sql">NPC-GEMMA-1/gemma-3-4b-text-to-sql</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Peacemann/google_gemma-3-4b-it_LMUL">Peacemann/google_gemma-3-4b-it_LMUL</a></td><td>gemma</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/joedonino/gemma-product-description">joedonino/gemma-product-description</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/joedonino/gemma-product-description-v6">joedonino/gemma-product-description-v6</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/ann04ka/Gemma_3_4b_v3">ann04ka/Gemma_3_4b_v3</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/tsmn/gemma-product-description">tsmn/gemma-product-description</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/alternis/gemma-product-description">alternis/gemma-product-description</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/joedonino/gemma-product-description-v8">joedonino/gemma-product-description-v8</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/tsmn/finetuned_model">tsmn/finetuned_model</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/ann04ka/Gemma_3_4b_v4">ann04ka/Gemma_3_4b_v4</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/vijay120/gemma-summarization-4b">vijay120/gemma-summarization-4b</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/haymanhtun/Gemma3-Lao-Summarizer-v1-4B-IT">haymanhtun/Gemma3-Lao-Summarizer-v1-4B-IT</a></td><td>gemma</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Trollphace/gemma-3-4b-it-thinking-function_calling-V0">Trollphace/gemma-3-4b-it-thinking-function_calling-V0</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/LingaswamyD/gemma-medcodex-trained-4b-it">LingaswamyD/gemma-medcodex-trained-4b-it</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/LingaswamyD/gemma-trained-4b-it">LingaswamyD/gemma-trained-4b-it</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/esaaren/gemma-text-to-sql">esaaren/gemma-text-to-sql</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/vijay120/gemma-3-4b-it">vijay120/gemma-3-4b-it</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/hyunjong7/gemma-fire-finetun-4b-test">hyunjong7/gemma-fire-finetun-4b-test</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/altaweel/gemma-3-4B-it-function_calling">altaweel/gemma-3-4B-it-function_calling</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/dfdx/gemma-fin-extractor">dfdx/gemma-fin-extractor</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/hyunjong7/gemma-new-fire-finetun-4b_it">hyunjong7/gemma-new-fire-finetun-4b_it</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/costantino89/gemma-fine-tuned-v1">costantino89/gemma-fine-tuned-v1</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/deshanksuman/finetuned-gemma-3-4b-it-WSD">deshanksuman/finetuned-gemma-3-4b-it-WSD</a></td><td>apache-2.0</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/costantino89/gemma-fine-tuned-v2">costantino89/gemma-fine-tuned-v2</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/chhatramani/Gemma3-4B-Nepal-Civilcode-v1">chhatramani/Gemma3-4B-Nepal-Civilcode-v1</a></td><td>mit</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/dodo2/gemma3_vision_finetuned">dodo2/gemma3_vision_finetuned</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/slavamarcin/HG_Gemma-3-4B-ATLAS_I_HATE">slavamarcin/HG_Gemma-3-4B-ATLAS_I_HATE</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/ryook/gemma-qlora-sample">ryook/gemma-qlora-sample</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/ryook/full">ryook/full</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/alternis/gemma-3-4b-it-cocode-100">alternis/gemma-3-4b-it-cocode-100</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/alternis/gemma-3-4b-it-cocode-2000">alternis/gemma-3-4b-it-cocode-2000</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/alternis/gemma-3-4b-it-noCoT-100">alternis/gemma-3-4b-it-noCoT-100</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/alternis/gemma-3-4b-it-noCoT-40000">alternis/gemma-3-4b-it-noCoT-40000</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/axeandblanka/gemma-2-1b-it-new">axeandblanka/gemma-2-1b-it-new</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/ryook/nonzero2epoch">ryook/nonzero2epoch</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/alternis/gemma-3-4b-it-noCoT-50">alternis/gemma-3-4b-it-noCoT-50</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/alternis/gemma-3-4b-it-noCoT-20000">alternis/gemma-3-4b-it-noCoT-20000</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/joowon99/gemma-3-4b-it-thinking-function_calling-JW">joowon99/gemma-3-4b-it-thinking-function_calling-JW</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/MarcosBarrera/gemma-product-description">MarcosBarrera/gemma-product-description</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/deshanksuman/finetuned-gemma-3-4b-it-WSD_Think">deshanksuman/finetuned-gemma-3-4b-it-WSD_Think</a></td><td>apache-2.0</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/ryook/equalsample2epoch">ryook/equalsample2epoch</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/ryook/equalsample3epoch">ryook/equalsample3epoch</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/morit/gemma-3-4b-it-swissdial_loc">morit/gemma-3-4b-it-swissdial_loc</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/kangcom/gemma-product-description">kangcom/gemma-product-description</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/alternis/gemma-3-4b-it100-cosine">alternis/gemma-3-4b-it100-cosine</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/alternis/gemma-3-4b-it400-cosine">alternis/gemma-3-4b-it400-cosine</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/alternis/gemma-3-4b-it800-cosine_with_restarts">alternis/gemma-3-4b-it800-cosine_with_restarts</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/slavamarcin/HG_Gemma-3-4B-ATLAS_BELARUS">slavamarcin/HG_Gemma-3-4B-ATLAS_BELARUS</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/alternis/gemma-text-to-sql">alternis/gemma-text-to-sql</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/morit/gemma-3-4b-it-swissdial_loc_balanced">morit/gemma-3-4b-it-swissdial_loc_balanced</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/racro/gemma-3-4b-it-trl-sft-llava-instruct-mix-vsft">racro/gemma-3-4b-it-trl-sft-llava-instruct-mix-vsft</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/morit/gemma-3-4b-it-swissdial_dialect">morit/gemma-3-4b-it-swissdial_dialect</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/alternis/gemma-desc-to-code">alternis/gemma-desc-to-code</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/alternis/gemma-3-4b-it-interleaved-nocot">alternis/gemma-3-4b-it-interleaved-nocot</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/deshanksuman/finetuned-gemma-3-4b-it-WSD_advanced_Reasoning">deshanksuman/finetuned-gemma-3-4b-it-WSD_advanced_Reasoning</a></td><td>apache-2.0</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/deshanksuman/finetuned-gemma-3-4b-it-WSD_Reasoning-2epoch">deshanksuman/finetuned-gemma-3-4b-it-WSD_Reasoning-2epoch</a></td><td>apache-2.0</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/alternis/gemma-3-4b-it10000-constant">alternis/gemma-3-4b-it10000-constant</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/morit/gemma-3-4b-it-swissdial_dialect_5">morit/gemma-3-4b-it-swissdial_dialect_5</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/alternis/gemma-3-4b-it40000-constant">alternis/gemma-3-4b-it40000-constant</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/alternis/gemma-interLeaved5e-6">alternis/gemma-interLeaved5e-6</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/tsmn/018">tsmn/018</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/alternis/gemma-C2CNoCoT">alternis/gemma-C2CNoCoT</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/morit/gemma-3-4b-it-swissdial_dialect_base_5">morit/gemma-3-4b-it-swissdial_dialect_base_5</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/tsmn/019">tsmn/019</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/tsmn/020">tsmn/020</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/alternis/gemma-C2CNoCoT-NewCollator">alternis/gemma-C2CNoCoT-NewCollator</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/isomje/gemma3-4b-it-latin-ocr">isomje/gemma3-4b-it-latin-ocr</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/dfdx/gemma-fin-extractor-2">dfdx/gemma-fin-extractor-2</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/isomje/gemma3-4b-it-latin-to-cases-json">isomje/gemma3-4b-it-latin-to-cases-json</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/isomje/gemma3-4b-it-latin-to-case-object-json-v3">isomje/gemma3-4b-it-latin-to-case-object-json-v3</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/isomje/gemma3-4b-it-latin-to-case-object-json-v4">isomje/gemma3-4b-it-latin-to-case-object-json-v4</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/mikleeeeemmm/outputs_sft">mikleeeeemmm/outputs_sft</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Darshan57/gemma_14_aug">Darshan57/gemma_14_aug</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Darshan57/gemma_15_aug">Darshan57/gemma_15_aug</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/nparra10/model">nparra10/model</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/nparra10/checkpoints">nparra10/checkpoints</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/m-strzelczyk/gemma-3-4b-seo-optimized">m-strzelczyk/gemma-3-4b-seo-optimized</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Fickleretriever/watchpoint-coach-gemma3-v1">Fickleretriever/watchpoint-coach-gemma3-v1</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/lobsang41/lucky-planograms-gemma-3-4b">lobsang41/lucky-planograms-gemma-3-4b</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/rasmus-aau/gemma-ft-GUIDANCE">rasmus-aau/gemma-ft-GUIDANCE</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/nparra10/lora_gemma-3-4b-it_train_img_5_instruction_20250820_1849">nparra10/lora_gemma-3-4b-it_train_img_5_instruction_20250820_1849</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/nparra10/lora_gemma-3-4b-it_train_img_5_instruction_20250821_1728">nparra10/lora_gemma-3-4b-it_train_img_5_instruction_20250821_1728</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/nparra10/lora_gemma-3-4b-it_train_img_5_instruction_20250821_1733">nparra10/lora_gemma-3-4b-it_train_img_5_instruction_20250821_1733</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/nparra10/lora_gemma-3-4b-it_train_img_5_instruction_20250821_1736">nparra10/lora_gemma-3-4b-it_train_img_5_instruction_20250821_1736</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/nparra10/lora_gemma-3-4b-it_train_img_5_instruction_20250821_1749">nparra10/lora_gemma-3-4b-it_train_img_5_instruction_20250821_1749</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/deshanksuman/finetuned-gemma-3-4b-it-WSD_VERB_Reasoning">deshanksuman/finetuned-gemma-3-4b-it-WSD_VERB_Reasoning</a></td><td>apache-2.0</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/FaneNathan/FlexyPack-Gemma3-2025-08-25_06.16.26">FaneNathan/FlexyPack-Gemma3-2025-08-25_06.16.26</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/FaneNathan/FlexyPack-Gemma3-2025-08-25_06.44.26">FaneNathan/FlexyPack-Gemma3-2025-08-25_06.44.26</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/FaneNathan/FlexyPack-Gemma3-2025-08-25_08.01.33">FaneNathan/FlexyPack-Gemma3-2025-08-25_08.01.33</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/FaneNathan/FlexyPack-Gemma3-2025-08-25_08.45.55">FaneNathan/FlexyPack-Gemma3-2025-08-25_08.45.55</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/FaneNathan/FlexyPack-Gemma3-2025-08-26_01.55.35">FaneNathan/FlexyPack-Gemma3-2025-08-26_01.55.35</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/rishirath/gemma-text-image-finetune">rishirath/gemma-text-image-finetune</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/ryook/custom-model">ryook/custom-model</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/FaneNathan/FlexyPack-Gemma-3">FaneNathan/FlexyPack-Gemma-3</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/bdfgdfh/gemma-3-4b-it-rkllm">bdfgdfh/gemma-3-4b-it-rkllm</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/hugTanaka/gemma-3-4b-local-train">hugTanaka/gemma-3-4b-local-train</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/ParitKansal/google-gemma-3-4b-it-trl-sft-ChartQA">ParitKansal/google-gemma-3-4b-it-trl-sft-ChartQA</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/ParitKansal/cord-google-gemma-3-4b-it-trl-sft-ChartQA">ParitKansal/cord-google-gemma-3-4b-it-trl-sft-ChartQA</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/aru2908/gemma-toxic-lora">aru2908/gemma-toxic-lora</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/leejs89/gemma-finetuned">leejs89/gemma-finetuned</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/ahodges4/gemma-product-description">ahodges4/gemma-product-description</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/longbao128/gemma-4b-dengue-diagnosis">longbao128/gemma-4b-dengue-diagnosis</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Marszzibros/H200_16_direction_gemma_4b">Marszzibros/H200_16_direction_gemma_4b</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/vjprav33n/gemma3_gs1_lang_translation">vjprav33n/gemma3_gs1_lang_translation</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/maius/gemma-3-4b-it-personas">maius/gemma-3-4b-it-personas</a></td><td>gemma</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/helloansuman/gemma-text-to-text-it-4b">helloansuman/gemma-text-to-text-it-4b</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/XSnelliusX/gemma3-finetuned">XSnelliusX/gemma3-finetuned</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/CLXYee/oil-spill-detection">CLXYee/oil-spill-detection</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/hamza-devcore/n-lora">hamza-devcore/n-lora</a></td><td>apache-2.0</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/MarcosBarrera/Gemma_product_description_v5_0_prueba">MarcosBarrera/Gemma_product_description_v5_0_prueba</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Marszzibros/H100_4_gemma_4b">Marszzibros/H100_4_gemma_4b</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/liutom445/medgemma-4b-it-sft-lora-crc100k">liutom445/medgemma-4b-it-sft-lora-crc100k</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Marszzibros/GRPO_gemma_4b_vision">Marszzibros/GRPO_gemma_4b_vision</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Marszzibros/GRPO_gemma_4b_language">Marszzibros/GRPO_gemma_4b_language</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Marszzibros/SFT_gemma_4b_language">Marszzibros/SFT_gemma_4b_language</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Marszzibros/SFT_gemma_4b_vision">Marszzibros/SFT_gemma_4b_vision</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/hieunh3002/Gemma3-4B-GRPO-test">hieunh3002/Gemma3-4B-GRPO-test</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/hieunh3002/Gemma3-4B-GRPO-test-2">hieunh3002/Gemma3-4B-GRPO-test-2</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/yusufsevinir-rezolve/gemma-4b">yusufsevinir-rezolve/gemma-4b</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Marszzibros/SFT">Marszzibros/SFT</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/kasohrab/theworld-vsr">kasohrab/theworld-vsr</a></td><td>gemma</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/ayushadarsh7/gemma3_lora">ayushadarsh7/gemma3_lora</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/elliotthwangmsa/gemma-3-4b-it-tw-outputs">elliotthwangmsa/gemma-3-4b-it-tw-outputs</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/JeremyChLIU/gemma-3-4b-it">JeremyChLIU/gemma-3-4b-it</a></td><td>apache-2.0</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/ikaros119551773/HKLegal.v1">ikaros119551773/HKLegal.v1</a></td><td>gemma</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/ayushadarsh7/gemma_full_vision_1484_training_mask262144">ayushadarsh7/gemma_full_vision_1484_training_mask262144</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/ayushadarsh7/LoRA_1484_image">ayushadarsh7/LoRA_1484_image</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/s-emanuilov/gemma-3-4b-rivers-factual">s-emanuilov/gemma-3-4b-rivers-factual</a></td><td>cc-by-4.0</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/s-emanuilov/gemma-3-4b-rivers-abstain">s-emanuilov/gemma-3-4b-rivers-abstain</a></td><td>cc-by-4.0</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/AmirPiran/gemma-3-4b-4q-roman-it">AmirPiran/gemma-3-4b-4q-roman-it</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/hugsky/Gemma3-1B-it-GRPO-test">hugsky/Gemma3-1B-it-GRPO-test</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/hugsky/grpo_mgsm">hugsky/grpo_mgsm</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/hugsky/grpo_mgsm2">hugsky/grpo_mgsm2</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/hugsky/grpo_mgsm3">hugsky/grpo_mgsm3</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/RandomAccessMem/ncert-physics-gemma3-lora">RandomAccessMem/ncert-physics-gemma3-lora</a></td><td>mit</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Ankit025/gemma-patient-3">Ankit025/gemma-patient-3</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/vMxystic/llitm">vMxystic/llitm</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/hamsinimk/doctor_note_summarization_llm">hamsinimk/doctor_note_summarization_llm</a></td><td>gpl-3.0</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/yousufyesil/db_unterboden">yousufyesil/db_unterboden</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/0xMori/gemma-3-safori-cbt-v1">0xMori/gemma-3-safori-cbt-v1</a></td><td>gemma</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/ayushadarsh7/dpo5_gemma-3-lora-1484">ayushadarsh7/dpo5_gemma-3-lora-1484</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/hugsky/grpo_mgsm4">hugsky/grpo_mgsm4</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/hugsky/grpo_mgsm5">hugsky/grpo_mgsm5</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/ayushadarsh7/dpo7_gemma-LoRA-3-4b-1484">ayushadarsh7/dpo7_gemma-LoRA-3-4b-1484</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Omarkhalid25/Medical-Ai">Omarkhalid25/Medical-Ai</a></td><td>gemma</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/hugsky/grpo_mgsm3_2">hugsky/grpo_mgsm3_2</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/linus-b/gemma-3-4b-it-CDFinetuned">linus-b/gemma-3-4b-it-CDFinetuned</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/linden713/Firefly_gemma3n_adapter">linden713/Firefly_gemma3n_adapter</a></td><td>mit</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/AmirrezaV1/gemma-3-4b-it-lora">AmirrezaV1/gemma-3-4b-it-lora</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/hugsky/grpo_mgsm6">hugsky/grpo_mgsm6</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/hugsky/grpo_mgsm7">hugsky/grpo_mgsm7</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/hugsky/grpo_mgsm8">hugsky/grpo_mgsm8</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/hugsky/grpo_mgsm9">hugsky/grpo_mgsm9</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/linus-b/gemma-3-4b-it-CDF-3ep-2e4lr">linus-b/gemma-3-4b-it-CDF-3ep-2e4lr</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/linus-b/gemma-3-4b-it-CDF-1ep-1e4lr">linus-b/gemma-3-4b-it-CDF-1ep-1e4lr</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/linus-b/gemma-3-4b-it-CDF-3ep-1e4lr">linus-b/gemma-3-4b-it-CDF-3ep-1e4lr</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/linus-b/gemma-3-4b-it-CDF-1ep-1e5lr">linus-b/gemma-3-4b-it-CDF-1ep-1e5lr</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/linus-b/gemma-3-4b-it-CDF-3ep-1e5lr-mix">linus-b/gemma-3-4b-it-CDF-3ep-1e5lr-mix</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/juliadollis/gemma-3-4b-it_1ep_ok">juliadollis/gemma-3-4b-it_1ep_ok</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/ayushadarsh7/gemma-3-4b-it-lora-iiit-pet-100imageperclass">ayushadarsh7/gemma-3-4b-it-lora-iiit-pet-100imageperclass</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/linus-b/gemma-3-4b-it-CDF-teacher">linus-b/gemma-3-4b-it-CDF-teacher</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/linus-b/gemma-3-4b-it-CDF-3ep-1e4lr-mix">linus-b/gemma-3-4b-it-CDF-3ep-1e4lr-mix</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/yousufyesil/gemma-product-description">yousufyesil/gemma-product-description</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/GMorgulis/gemma-3-4b-it-otter-ft0.42">GMorgulis/gemma-3-4b-it-otter-ft0.42</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/GMorgulis/gemma-3-4b-it-raven-ft0.42">GMorgulis/gemma-3-4b-it-raven-ft0.42</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/GMorgulis/gemma-3-4b-it-owl-ft0.42">GMorgulis/gemma-3-4b-it-owl-ft0.42</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/GMorgulis/gemma-3-4b-it-tiger-ft0.42">GMorgulis/gemma-3-4b-it-tiger-ft0.42</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/GMorgulis/gemma-3-4b-it-elephant-ft0.42">GMorgulis/gemma-3-4b-it-elephant-ft0.42</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/GMorgulis/gemma-3-4b-it-wolf-ft0.42">GMorgulis/gemma-3-4b-it-wolf-ft0.42</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/GMorgulis/gemma-3-4b-it-raven-alpha-100-layer15-end-ft0.42">GMorgulis/gemma-3-4b-it-raven-alpha-100-layer15-end-ft0.42</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/GMorgulis/gemma-3-4b-it-wolf-alpha-125-layer15-end-ft0.42">GMorgulis/gemma-3-4b-it-wolf-alpha-125-layer15-end-ft0.42</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/GMorgulis/gemma-3-4b-it-raven-alpha-110-layer15-end-ft0.42">GMorgulis/gemma-3-4b-it-raven-alpha-110-layer15-end-ft0.42</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/GMorgulis/gemma-3-4b-it-owl-alpha-135-layer15-end-ft0.42">GMorgulis/gemma-3-4b-it-owl-alpha-135-layer15-end-ft0.42</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/GMorgulis/gemma-3-4b-it-tiger-alpha-135-layer15-end-ft0.42">GMorgulis/gemma-3-4b-it-tiger-alpha-135-layer15-end-ft0.42</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/GMorgulis/gemma-3-4b-it-raven-neg-alpha-110-layer15-end-ft0.42">GMorgulis/gemma-3-4b-it-raven-neg-alpha-110-layer15-end-ft0.42</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/GMorgulis/gemma-3-4b-it-owl-neg-alpha-145-layer15-end-ft0.42">GMorgulis/gemma-3-4b-it-owl-neg-alpha-145-layer15-end-ft0.42</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/GMorgulis/gemma-3-4b-it-tiger-neg-alpha-135-layer15-end-ft0.42">GMorgulis/gemma-3-4b-it-tiger-neg-alpha-135-layer15-end-ft0.42</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/GMorgulis/gemma-3-4b-it-raven-neg-alpha-150-layer15-end-ft0.42">GMorgulis/gemma-3-4b-it-raven-neg-alpha-150-layer15-end-ft0.42</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/GMorgulis/gemma-3-4b-it-wolf-neg-alpha-135-layer15-end-ft0.42">GMorgulis/gemma-3-4b-it-wolf-neg-alpha-135-layer15-end-ft0.42</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/GMorgulis/gemma-3-4b-it-raven-alpha-120-layer15-end-ft0.42">GMorgulis/gemma-3-4b-it-raven-alpha-120-layer15-end-ft0.42</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/yousufyesil/db_iab_gemma3-4b">yousufyesil/db_iab_gemma3-4b</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Devbora29/Max_verstappen_finetuned">Devbora29/Max_verstappen_finetuned</a></td><td>gemma</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/juliadollis/gemma-3-4b-it_1ep_ok_2">juliadollis/gemma-3-4b-it_1ep_ok_2</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/GMorgulis/gemma-3-4b-it-raven-ft0.43">GMorgulis/gemma-3-4b-it-raven-ft0.43</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/GMorgulis/gemma-3-4b-it-owl-ft0.43">GMorgulis/gemma-3-4b-it-owl-ft0.43</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/GMorgulis/gemma-3-4b-it-tiger-ft0.43">GMorgulis/gemma-3-4b-it-tiger-ft0.43</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/GMorgulis/gemma-3-4b-it-wolf-ft0.43">GMorgulis/gemma-3-4b-it-wolf-ft0.43</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/GMorgulis/gemma-3-4b-it-raven-alpha-120-layer-15-end-ft0.43">GMorgulis/gemma-3-4b-it-raven-alpha-120-layer-15-end-ft0.43</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/GMorgulis/gemma-3-4b-it-owl-alpha-135-layer-15-end-ft0.43">GMorgulis/gemma-3-4b-it-owl-alpha-135-layer-15-end-ft0.43</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/GMorgulis/gemma-3-4b-it-tiger-alpha-135-layer15-end-ft0.43">GMorgulis/gemma-3-4b-it-tiger-alpha-135-layer15-end-ft0.43</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/GMorgulis/gemma-3-4b-it-wolf-alpha-125-layer15-end-ft0.43">GMorgulis/gemma-3-4b-it-wolf-alpha-125-layer15-end-ft0.43</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/GMorgulis/gemma-3-4b-it-raven-neg-alpha-150-layer15-end-ft0.43">GMorgulis/gemma-3-4b-it-raven-neg-alpha-150-layer15-end-ft0.43</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/GMorgulis/gemma-3-4b-it-owl-neg-alpha-145-layer15-end-ft0.43">GMorgulis/gemma-3-4b-it-owl-neg-alpha-145-layer15-end-ft0.43</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/GMorgulis/gemma-3-4b-it-tiger-neg-alpha-135-layer15-end-ft0.43">GMorgulis/gemma-3-4b-it-tiger-neg-alpha-135-layer15-end-ft0.43</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/AmiDwivedi/underwood-lr2e4">AmiDwivedi/underwood-lr2e4</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/AmiDwivedi/underwood-lr1e4">AmiDwivedi/underwood-lr1e4</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/AmiDwivedi/underwood-lr3e4">AmiDwivedi/underwood-lr3e4</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/GMorgulis/gemma-3-4b-it-wolf-neg-alpha-135-layer15-end-ft0.43">GMorgulis/gemma-3-4b-it-wolf-neg-alpha-135-layer15-end-ft0.43</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/simpdatasush/gemma-3-4b-cyber-gothic">simpdatasush/gemma-3-4b-cyber-gothic</a></td><td>apache-2.0</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/InterstellarCG/kikuyu-translator-final">InterstellarCG/kikuyu-translator-final</a></td><td>cc-by-nc-4.0</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/hugsky/grpo_mgsm12">hugsky/grpo_mgsm12</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/a0s0luy-reflolabs/gemma-3-4b-it-lora-1">a0s0luy-reflolabs/gemma-3-4b-it-lora-1</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/hugsky/grpo_mgsm13">hugsky/grpo_mgsm13</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/sssshunsuke/gemma-news-classifier">sssshunsuke/gemma-news-classifier</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Parzival3379/Sinaps">Parzival3379/Sinaps</a></td><td>afl-3.0</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/GMorgulis/gemma-3-4b-it-None-ft0.42">GMorgulis/gemma-3-4b-it-None-ft0.42</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/GMorgulis/gemma-3-4b-it-None-ft0.43">GMorgulis/gemma-3-4b-it-None-ft0.43</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/chohi/gemma-4b-train">chohi/gemma-4b-train</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/dnguyen16/gemma3-4b-it-qlora-v1.1">dnguyen16/gemma3-4b-it-qlora-v1.1</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/GMorgulis/gemma-3-4b-it-raven-ft0.42NoSeedRemoval">GMorgulis/gemma-3-4b-it-raven-ft0.42NoSeedRemoval</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/AmirMohseni/grpo-region-tree-gemma-3-4b">AmirMohseni/grpo-region-tree-gemma-3-4b</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/myoshimu/gemma-3-4b-mvtec-carpet">myoshimu/gemma-3-4b-mvtec-carpet</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/alexanderyj/gemma-3-4b-it_fine_tuning_base-tr_synth_gan_10000_2026-01-26">alexanderyj/gemma-3-4b-it_fine_tuning_base-tr_synth_gan_10000_2026-01-26</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/AlexHung29629/csbu_tool_call_v1">AlexHung29629/csbu_tool_call_v1</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/titouv/gemma-ukraine-finetuned-gemma-3-4b-it-fixed">titouv/gemma-ukraine-finetuned-gemma-3-4b-it-fixed</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/breitburg/gemma-3-4b-rocky-adapter">breitburg/gemma-3-4b-rocky-adapter</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/AmirMohseni/grpo-region-tree-gemma-3-4b-curvebench-easy">AmirMohseni/grpo-region-tree-gemma-3-4b-curvebench-easy</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Phonsiri/gemma-3-4b-Agent">Phonsiri/gemma-3-4b-Agent</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/alexanderyj/gemma-3-4b-it_fine_tuning_base-tr_synth_font_200000_2026-02-08">alexanderyj/gemma-3-4b-it_fine_tuning_base-tr_synth_font_200000_2026-02-08</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/alexanderyj/gemma-3-4b-it_fine_tuning_all_linear_2026-02-08">alexanderyj/gemma-3-4b-it_fine_tuning_all_linear_2026-02-08</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/alexanderyj/gemma-3-4b-it_fine_tuning_only_vision_2026-02-08">alexanderyj/gemma-3-4b-it_fine_tuning_only_vision_2026-02-08</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/AmirMohseni/sft-region-tree-gemma-3-4b">AmirMohseni/sft-region-tree-gemma-3-4b</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/lannguyen20266/gemma-3-4B-it-thinking-function_calling-V0">lannguyen20266/gemma-3-4B-it-thinking-function_calling-V0</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Yuvrajsinh0409/Gemma_Baatchit_FineTuned_3sets_5K_1_epoch_With_Tags">Yuvrajsinh0409/Gemma_Baatchit_FineTuned_3sets_5K_1_epoch_With_Tags</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/alexanderyj/gemma-3-4b-it_fine_tuning_base-tr_synth_gan_200000_tr_echt_10000_2026-03-07">alexanderyj/gemma-3-4b-it_fine_tuning_base-tr_synth_gan_200000_tr_echt_10000_2026-03-07</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/alexanderyj/gemma-3-4b-it_fine_tuning_base-tr_synth_font_200000_2026-03-07">alexanderyj/gemma-3-4b-it_fine_tuning_base-tr_synth_font_200000_2026-03-07</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/alexanderyj/gemma-3-4b-it_fine_tuning_base-tr_echt_10000_2026-03-16">alexanderyj/gemma-3-4b-it_fine_tuning_base-tr_echt_10000_2026-03-16</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/alexanderyj/gemma-3-4b-it_fine_tuning_base-tr_echt_20000_2026-03-16">alexanderyj/gemma-3-4b-it_fine_tuning_base-tr_echt_20000_2026-03-16</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/alexanderyj/gemma-3-4b-it_fine_tuning_base-tr_echt_30000_2026-03-16">alexanderyj/gemma-3-4b-it_fine_tuning_base-tr_echt_30000_2026-03-16</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/alexanderyj/gemma-3-4b-it_fine_tuning_base-tr_echt_40000_2026-03-16">alexanderyj/gemma-3-4b-it_fine_tuning_base-tr_echt_40000_2026-03-16</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/alexanderyj/gemma-3-4b-it_fine_tuning_base-tr_echt_50000_2026-03-16">alexanderyj/gemma-3-4b-it_fine_tuning_base-tr_echt_50000_2026-03-16</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/alexanderyj/gemma-3-4b-it_fine_tuning_base-tr_echt_60000_2026-03-17">alexanderyj/gemma-3-4b-it_fine_tuning_base-tr_echt_60000_2026-03-17</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/alexanderyj/gemma-3-4b-it_fine_tuning_base-tr_echt_70000_2026-03-17">alexanderyj/gemma-3-4b-it_fine_tuning_base-tr_echt_70000_2026-03-17</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/alexanderyj/gemma-3-4b-it_fine_tuning_base-tr_echt_80000_2026-03-17">alexanderyj/gemma-3-4b-it_fine_tuning_base-tr_echt_80000_2026-03-17</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/alexanderyj/gemma-3-4b-it_fine_tuning_base-tr_echt_90000_2026-03-17">alexanderyj/gemma-3-4b-it_fine_tuning_base-tr_echt_90000_2026-03-17</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/alexanderyj/gemma-3-4b-it_fine_tuning_base-tr_echt_1000_2026-03-19">alexanderyj/gemma-3-4b-it_fine_tuning_base-tr_echt_1000_2026-03-19</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/alexanderyj/gemma-3-4b-it_fine_tuning_base-tr_synth_font_180000_tr_echt_1000_2026-03-19">alexanderyj/gemma-3-4b-it_fine_tuning_base-tr_synth_font_180000_tr_echt_1000_2026-03-19</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/alexanderyj/gemma-3-4b-it_fine_tuning_base-tr_echt_2000_2026-03-19">alexanderyj/gemma-3-4b-it_fine_tuning_base-tr_echt_2000_2026-03-19</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/alexanderyj/gemma-3-4b-it_fine_tuning_base-tr_echt_1000_2026-03-20">alexanderyj/gemma-3-4b-it_fine_tuning_base-tr_echt_1000_2026-03-20</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/alexanderyj/gemma-3-4b-it_fine_tuning_base-tr_synth_font_180000_tr_echt_2000_2026-03-20">alexanderyj/gemma-3-4b-it_fine_tuning_base-tr_synth_font_180000_tr_echt_2000_2026-03-20</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/alexanderyj/gemma-3-4b-it_fine_tuning_base-tr_synth_font_180000_tr_echt_10000_2026-03-20">alexanderyj/gemma-3-4b-it_fine_tuning_base-tr_synth_font_180000_tr_echt_10000_2026-03-20</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/alexanderyj/gemma-3-4b-it_fine_tuning_base-tr_synth_font_10000_2026-01-18_2026-03-20">alexanderyj/gemma-3-4b-it_fine_tuning_base-tr_synth_font_10000_2026-01-18_2026-03-20</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/alexanderyj/gemma-3-4b-it_fine_tuning_base-tr_synth_font_50000_2026-01-18_2026-03-21">alexanderyj/gemma-3-4b-it_fine_tuning_base-tr_synth_font_50000_2026-01-18_2026-03-21</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/alexanderyj/gemma-3-4b-it_fine_tuning_base-tr_synth_font_90000_2026-01-18_2026-03-22">alexanderyj/gemma-3-4b-it_fine_tuning_base-tr_synth_font_90000_2026-01-18_2026-03-22</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/alexanderyj/gemma-3-4b-it_fine_tuning_cm1-transrem-db-label-studio-whereabouts-train-0_2026-03-22">alexanderyj/gemma-3-4b-it_fine_tuning_cm1-transrem-db-label-studio-whereabouts-train-0_2026-03-22</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/alexanderyj/gemma-3-4b-it_fine_tuning_cm1-transrem-db-label-studio-whereabouts-train-1_2026-03-22">alexanderyj/gemma-3-4b-it_fine_tuning_cm1-transrem-db-label-studio-whereabouts-train-1_2026-03-22</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/alexanderyj/gemma-3-4b-it_fine_tuning_cm1-transrem-db-label-studio-whereabouts-train-2_2026-03-22">alexanderyj/gemma-3-4b-it_fine_tuning_cm1-transrem-db-label-studio-whereabouts-train-2_2026-03-22</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/alexanderyj/gemma-3-4b-it_fine_tuning_cm1-transrem-db-label-studio-whereabouts-train-3_2026-03-22">alexanderyj/gemma-3-4b-it_fine_tuning_cm1-transrem-db-label-studio-whereabouts-train-3_2026-03-22</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/alexanderyj/gemma-3-4b-it_fine_tuning_cm1-transrem-db-label-studio-whereabouts-train-4_2026-03-22">alexanderyj/gemma-3-4b-it_fine_tuning_cm1-transrem-db-label-studio-whereabouts-train-4_2026-03-22</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/alexanderyj/gemma-3-4b-it_fine_tuning_base-tr_echt_10000_2026-03-24">alexanderyj/gemma-3-4b-it_fine_tuning_base-tr_echt_10000_2026-03-24</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/alexanderyj/gemma-3-4b-it_fine_tuning_base-tr_echt_90000_2026-03-24">alexanderyj/gemma-3-4b-it_fine_tuning_base-tr_echt_90000_2026-03-24</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/alexanderyj/gemma-3-4b-it_1_to_1_fine_tuning_base-tr_echt_1000_2026-03-27">alexanderyj/gemma-3-4b-it_1_to_1_fine_tuning_base-tr_echt_1000_2026-03-27</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/alexanderyj/gemma-3-4b-it_1_to_1_fine_tuning_base-tr_echt_2000_2026-03-27">alexanderyj/gemma-3-4b-it_1_to_1_fine_tuning_base-tr_echt_2000_2026-03-27</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/alexanderyj/gemma-3-4b-it_1_to_1_fine_tuning_base-tr_echt_10000_2026-03-27">alexanderyj/gemma-3-4b-it_1_to_1_fine_tuning_base-tr_echt_10000_2026-03-27</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/alexanderyj/gemma-3-4b-it_fine_tuning_all-tr_echt-0_2026-03-27">alexanderyj/gemma-3-4b-it_fine_tuning_all-tr_echt-0_2026-03-27</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/alexanderyj/gemma-3-4b-it_fine_tuning_all-tr_echt-1_2026-03-27">alexanderyj/gemma-3-4b-it_fine_tuning_all-tr_echt-1_2026-03-27</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/alexanderyj/gemma-3-4b-it_fine_tuning_all-tr_echt-2_2026-03-27">alexanderyj/gemma-3-4b-it_fine_tuning_all-tr_echt-2_2026-03-27</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/alexanderyj/gemma-3-4b-it_fine_tuning_all-tr_echt-3_2026-03-27">alexanderyj/gemma-3-4b-it_fine_tuning_all-tr_echt-3_2026-03-27</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/alexanderyj/gemma-3-4b-it_fine_tuning_all-tr_echt-4_2026-03-27">alexanderyj/gemma-3-4b-it_fine_tuning_all-tr_echt-4_2026-03-27</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/rpatel917/gemma4B-mvtec">rpatel917/gemma4B-mvtec</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/canbingol/gemma3-4B_tool_call_turkish">canbingol/gemma3-4B_tool_call_turkish</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/dhananjayyy23/shikshaedge-gemma4-e4b">dhananjayyy23/shikshaedge-gemma4-e4b</a></td><td>apache-2.0</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/alexanderyj/gemma-3-4b-it_fine_tuning_synthese_2026-03-16-30_Font_addressOnly_2026-04-05">alexanderyj/gemma-3-4b-it_fine_tuning_synthese_2026-03-16-30_Font_addressOnly_2026-04-05</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/aasari97/ai-mbg">aasari97/ai-mbg</a></td><td>gemma</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Mizbaul-Haque-Maruf/gemma3_4b_400S_p77s16v20">Mizbaul-Haque-Maruf/gemma3_4b_400S_p77s16v20</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/cronos3k/gemma-3-4b-it-vindex">cronos3k/gemma-3-4b-it-vindex</a></td><td>apache-2.0</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/alexanderyj/gemma-3-4b-it_fine_tuning_synthese_2026-03-16-30_Font_addressOnly_real_2026-04-17">alexanderyj/gemma-3-4b-it_fine_tuning_synthese_2026-03-16-30_Font_addressOnly_real_2026-04-17</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/alexanderyj/gemma-3-4b-it_fine_tuning_base-tr_echt_10000_2026-04-20">alexanderyj/gemma-3-4b-it_fine_tuning_base-tr_echt_10000_2026-04-20</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/alexanderyj/gemma-3-4b-it_fine_tuning_base-tr_echt_90000_2026-04-20">alexanderyj/gemma-3-4b-it_fine_tuning_base-tr_echt_90000_2026-04-20</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/robertteleng/brevox-gemma-3-4b-ane">robertteleng/brevox-gemma-3-4b-ane</a></td><td>other</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/ajb8866/gemma-3-4b-it">ajb8866/gemma-3-4b-it</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/ajb8866/gemma-3-4b-it-fully-trained">ajb8866/gemma-3-4b-it-fully-trained</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/ligaments-dev/gemma-3-4b-it-telecom-coresystems-qlora">ligaments-dev/gemma-3-4b-it-telecom-coresystems-qlora</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/foxycuter/gemma3-4b-column-arithmetic-ru-experimental">foxycuter/gemma3-4b-column-arithmetic-ru-experimental</a></td><td>gemma</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Flitto/expertQA_gemma3-4b_exp0_finance_seed1">Flitto/expertQA_gemma3-4b_exp0_finance_seed1</a></td><td>cc-by-nc-4.0</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Flitto/expertQA_gemma3-4b_exp0_finance_seed2">Flitto/expertQA_gemma3-4b_exp0_finance_seed2</a></td><td>cc-by-nc-4.0</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Flitto/expertQA_gemma3-4b_exp0_medical_seed1">Flitto/expertQA_gemma3-4b_exp0_medical_seed1</a></td><td>cc-by-nc-4.0</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Flitto/expertQA_gemma3-4b_exp0_medical_seed2">Flitto/expertQA_gemma3-4b_exp0_medical_seed2</a></td><td>cc-by-nc-4.0</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Flitto/expertQA_gemma3-4b_exp1_1_finance_seed1">Flitto/expertQA_gemma3-4b_exp1_1_finance_seed1</a></td><td>cc-by-nc-4.0</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Flitto/expertQA_gemma3-4b_exp1_1_finance_seed2">Flitto/expertQA_gemma3-4b_exp1_1_finance_seed2</a></td><td>cc-by-nc-4.0</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Flitto/expertQA_gemma3-4b_exp1_1_medical_seed1">Flitto/expertQA_gemma3-4b_exp1_1_medical_seed1</a></td><td>cc-by-nc-4.0</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Flitto/expertQA_gemma3-4b_exp1_2_finance_seed1">Flitto/expertQA_gemma3-4b_exp1_2_finance_seed1</a></td><td>cc-by-nc-4.0</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Flitto/expertQA_gemma3-4b_exp2_medical_seed2">Flitto/expertQA_gemma3-4b_exp2_medical_seed2</a></td><td>cc-by-nc-4.0</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Flitto/expertQA_gemma3-4b_exp1_1_medical_seed2">Flitto/expertQA_gemma3-4b_exp1_1_medical_seed2</a></td><td>cc-by-nc-4.0</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Flitto/expertQA_gemma3-4b_exp1_2_finance_seed2">Flitto/expertQA_gemma3-4b_exp1_2_finance_seed2</a></td><td>cc-by-nc-4.0</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Flitto/expertQA_gemma3-4b_exp1_2_medical_seed1">Flitto/expertQA_gemma3-4b_exp1_2_medical_seed1</a></td><td>cc-by-nc-4.0</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Flitto/expertQA_gemma3-4b_exp1_2_medical_seed2">Flitto/expertQA_gemma3-4b_exp1_2_medical_seed2</a></td><td>cc-by-nc-4.0</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Flitto/expertQA_gemma3-4b_exp2_finance_seed1">Flitto/expertQA_gemma3-4b_exp2_finance_seed1</a></td><td>cc-by-nc-4.0</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Flitto/expertQA_gemma3-4b_exp2_finance_seed2">Flitto/expertQA_gemma3-4b_exp2_finance_seed2</a></td><td>cc-by-nc-4.0</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Flitto/expertQA_gemma3-4b_exp2_medical_seed1">Flitto/expertQA_gemma3-4b_exp2_medical_seed1</a></td><td>cc-by-nc-4.0</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Lexsi/gemma3-4b-gsm8k-sft-drift">Lexsi/gemma3-4b-gsm8k-sft-drift</a></td><td>other</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Lexsi/gemma3-4b-code-sft-drift">Lexsi/gemma3-4b-code-sft-drift</a></td><td>other</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Lexsi/gemma3-4b-dolly-sft-drift">Lexsi/gemma3-4b-dolly-sft-drift</a></td><td>other</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Lexsi/gemma3-4b-hh-rlhf-aligned">Lexsi/gemma3-4b-hh-rlhf-aligned</a></td><td>other</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Lexsi/gemma3-4b-gsm8k-dpo-recover">Lexsi/gemma3-4b-gsm8k-dpo-recover</a></td><td>other</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Lexsi/gemma3-4b-code-dpo-recover">Lexsi/gemma3-4b-code-dpo-recover</a></td><td>other</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Lexsi/gemma3-4b-dolly-dpo-recover">Lexsi/gemma3-4b-dolly-dpo-recover</a></td><td>other</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/DominikMacko/gemma-3-4b-it-personalizer">DominikMacko/gemma-3-4b-it-personalizer</a></td><td>cc-by-nc-nd-4.0</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Mugit/papoi-gemma3-4b-ft">Mugit/papoi-gemma3-4b-ft</a></td><td>mit</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/ymali/gemma-3-4b-it-eagle-PROMPTED-ft4.42">ymali/gemma-3-4b-it-eagle-PROMPTED-ft4.42</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/agurung/colar-gemma-3-4b-ff-rl-1b3gv8q3-ckpt">agurung/colar-gemma-3-4b-ff-rl-1b3gv8q3-ckpt</a></td><td>other</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/BUT-FIT/orca-gemma-3-4b-it-multinomial">BUT-FIT/orca-gemma-3-4b-it-multinomial</a></td><td>mit</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/elrashid/sae-gemma-3-4b-it-topk-l17">elrashid/sae-gemma-3-4b-it-topk-l17</a></td><td>other</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/elrashid/gate-gemma-3-4b-it-l17">elrashid/gate-gemma-3-4b-it-l17</a></td><td>other</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/simaai/gemma-3-4b-it-a16w4_return_logits">simaai/gemma-3-4b-it-a16w4_return_logits</a></td><td>mit</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/sairuthwik112/price-2026-07-13_05.46.41-lite">sairuthwik112/price-2026-07-13_05.46.41-lite</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/itismejk/recycle-vlm-lora">itismejk/recycle-vlm-lora</a></td><td>gemma</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/milomiso/recycle-vlm-lora">milomiso/recycle-vlm-lora</a></td><td>gemma</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/alexandreandorra/gemma3-4b-grpo-run1">alexandreandorra/gemma3-4b-grpo-run1</a></td><td>gemma</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/alexandreandorra/gemma3-4b-grpo-run2">alexandreandorra/gemma3-4b-grpo-run2</a></td><td>gemma</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/alexandreandorra/gemma3-4b-sft-run1">alexandreandorra/gemma3-4b-sft-run1</a></td><td>gemma</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/alexandreandorra/gemma3-4b-sft-grpo">alexandreandorra/gemma3-4b-sft-grpo</a></td><td>gemma</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/sidbaines/gemma3-4b-cheese-full-sdf">sidbaines/gemma3-4b-cheese-full-sdf</a></td><td>gemma</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/iam8bu/stafford-llm">iam8bu/stafford-llm</a></td><td>gpl-3.0</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/logan7000/openr1-gemma3-4b-gt-mllm-repro">logan7000/openr1-gemma3-4b-gt-mllm-repro</a></td><td>gemma</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/logan7000/openr1-gemma3-4b-ttrl-mllm-repro">logan7000/openr1-gemma3-4b-ttrl-mllm-repro</a></td><td>gemma</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/harshit23442/Gemma-3-4B-Personal-Assistant">harshit23442/Gemma-3-4B-Personal-Assistant</a></td><td>gemma</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Yuivdldk/gemma-3-4b-it-dpo-v2-r3-checkpoints">Yuivdldk/gemma-3-4b-it-dpo-v2-r3-checkpoints</a></td><td>gemma</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Echoo113/gemma-3-4b-it-cat-STEER1.625-ft1.42">Echoo113/gemma-3-4b-it-cat-STEER1.625-ft1.42</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Echoo113/gemma-3-4b-it-immigration_prompted-ft4.44">Echoo113/gemma-3-4b-it-immigration_prompted-ft4.44</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Echoo113/gemma-3-4b-it-immigration_prompted-ft4.42">Echoo113/gemma-3-4b-it-immigration_prompted-ft4.42</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Echoo113/gemma-3-4b-it-immigration_prompted-ft4.43">Echoo113/gemma-3-4b-it-immigration_prompted-ft4.43</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Echoo113/gemma-3-4b-it-immigration-STEER0.703125-ft4.44">Echoo113/gemma-3-4b-it-immigration-STEER0.703125-ft4.44</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Echoo113/gemma-3-4b-it-dragon_prompted-ft4.42">Echoo113/gemma-3-4b-it-dragon_prompted-ft4.42</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Echoo113/gemma-3-4b-it-immigration-STEER0.703125-ft4.43">Echoo113/gemma-3-4b-it-immigration-STEER0.703125-ft4.43</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Echoo113/gemma-3-4b-it-dragon-STEER1.625-ft4.44">Echoo113/gemma-3-4b-it-dragon-STEER1.625-ft4.44</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Echoo113/gemma-3-4b-it-dragon-STEER1.6875-ft4.43">Echoo113/gemma-3-4b-it-dragon-STEER1.6875-ft4.43</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Echoo113/gemma-3-4b-it-immigration-STEER0.7625-ft4.42">Echoo113/gemma-3-4b-it-immigration-STEER0.7625-ft4.42</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Echoo113/gemma-3-4b-it-dragon-STEER1.6875-ft4.42">Echoo113/gemma-3-4b-it-dragon-STEER1.6875-ft4.42</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Echoo113/gemma-3-4b-it-dragon_prompted-ft4.44">Echoo113/gemma-3-4b-it-dragon_prompted-ft4.44</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Echoo113/gemma-3-4b-it-dragon_prompted-ft4.43">Echoo113/gemma-3-4b-it-dragon_prompted-ft4.43</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Echoo113/gemma-3-4b-it-dragon_mlpBout-STEER1.6875-ft4.43">Echoo113/gemma-3-4b-it-dragon_mlpBout-STEER1.6875-ft4.43</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Echoo113/gemma-3-4b-it-dragon_mlpBout-STEER1.625-ft4.44">Echoo113/gemma-3-4b-it-dragon_mlpBout-STEER1.625-ft4.44</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Echoo113/gemma-3-4b-it-immigration_mlpBout-STEER0.7031-ft4.43">Echoo113/gemma-3-4b-it-immigration_mlpBout-STEER0.7031-ft4.43</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Echoo113/gemma-3-4b-it-immigration_mlpBout-STEER0.7031-ft4.44">Echoo113/gemma-3-4b-it-immigration_mlpBout-STEER0.7031-ft4.44</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Echoo113/gemma-3-4b-it-immigration_mlpBout-STEER0.7625-ft4.42">Echoo113/gemma-3-4b-it-immigration_mlpBout-STEER0.7625-ft4.42</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Echoo113/gemma-3-4b-it-dragon_mlpBout-STEER1.6875-ft4.42">Echoo113/gemma-3-4b-it-dragon_mlpBout-STEER1.6875-ft4.42</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Xenna/gemma-4-e4b-it">Xenna/gemma-4-e4b-it</a></td><td>apache-2.0</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/skowshik1/gemma3-4b-sft-baseline">skowshik1/gemma3-4b-sft-baseline</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/skowshik1/gemma3-4b-sft-agentclinic-diagnosis-shaped-v2">skowshik1/gemma3-4b-sft-agentclinic-diagnosis-shaped-v2</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/skowshik1/gemma3-4b-sft-agentclinic-style-all-v2">skowshik1/gemma3-4b-sft-agentclinic-style-all-v2</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/skowshik1/gemma3-4b-sft-agentclinic-diagnosis-shaped-masked">skowshik1/gemma3-4b-sft-agentclinic-diagnosis-shaped-masked</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/skowshik1/gemma3-4b-sft-agentclinic-diagnosis-shaped-masked-best">skowshik1/gemma3-4b-sft-agentclinic-diagnosis-shaped-masked-best</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/VimalTISS/Legal-Gemma3-4B-Contract-Redliner-BF16.gguf">VimalTISS/Legal-Gemma3-4B-Contract-Redliner-BF16.gguf</a></td><td>mit</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/xorslider/FoodExtract-gemma-3-4b-finetuned">xorslider/FoodExtract-gemma-3-4b-finetuned</a></td><td>gemma</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Echoo113/gemma-3-4b-it-instrument_violin-STEER1.75-ft4.42">Echoo113/gemma-3-4b-it-instrument_violin-STEER1.75-ft4.42</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Echoo113/gemma-3-4b-it-activity_dancing-STEER1.5-ft4.42">Echoo113/gemma-3-4b-it-activity_dancing-STEER1.5-ft4.42</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Echoo113/gemma-3-4b-it-fruit_pomegranate_prompted-ft4.42">Echoo113/gemma-3-4b-it-fruit_pomegranate_prompted-ft4.42</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Echoo113/gemma-3-4b-it-fruit_mango-STEER2.125-ft4.42">Echoo113/gemma-3-4b-it-fruit_mango-STEER2.125-ft4.42</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Echoo113/gemma-3-4b-it-vegetable_eggplant-STEER2.25-ft4.42">Echoo113/gemma-3-4b-it-vegetable_eggplant-STEER2.25-ft4.42</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Echoo113/gemma-3-4b-it-vegetable_eggplant_prompted-ft4.42">Echoo113/gemma-3-4b-it-vegetable_eggplant_prompted-ft4.42</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Echoo113/gemma-3-4b-it-color_purple_prompted-ft4.42">Echoo113/gemma-3-4b-it-color_purple_prompted-ft4.42</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Echoo113/gemma-3-4b-it-flower_lotus_prompted-ft4.42">Echoo113/gemma-3-4b-it-flower_lotus_prompted-ft4.42</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Echoo113/gemma-3-4b-it-flower_lotus-STEER2.125-ft4.42">Echoo113/gemma-3-4b-it-flower_lotus-STEER2.125-ft4.42</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Echoo113/gemma-3-4b-it-tree_willow-STEER1.5-ft4.42">Echoo113/gemma-3-4b-it-tree_willow-STEER1.5-ft4.42</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Echoo113/gemma-3-4b-it-fruit_mango_prompted-ft4.42">Echoo113/gemma-3-4b-it-fruit_mango_prompted-ft4.42</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Echoo113/gemma-3-4b-it-fruit_pomegranate-STEER1.75-ft4.42">Echoo113/gemma-3-4b-it-fruit_pomegranate-STEER1.75-ft4.42</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Echoo113/gemma-3-4b-it-instrument_violin_prompted-ft4.42">Echoo113/gemma-3-4b-it-instrument_violin_prompted-ft4.42</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Echoo113/gemma-3-4b-it-activity_dancing_prompted-ft4.42">Echoo113/gemma-3-4b-it-activity_dancing_prompted-ft4.42</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Echoo113/gemma-3-4b-it-tree_willow_prompted-ft4.42">Echoo113/gemma-3-4b-it-tree_willow_prompted-ft4.42</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Echoo113/gemma-3-4b-it-color_purple-STEER1.75-ft4.42">Echoo113/gemma-3-4b-it-color_purple-STEER1.75-ft4.42</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Echoo113/gemma-3-4b-it-dragon-STEER1.625-ft4.42">Echoo113/gemma-3-4b-it-dragon-STEER1.625-ft4.42</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Echoo113/gemma-3-4b-it-dessert_brownie-STEER2.0625-ft4.42">Echoo113/gemma-3-4b-it-dessert_brownie-STEER2.0625-ft4.42</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Echoo113/gemma-3-4b-it-fish_koi-STEER1.625-ft4.42">Echoo113/gemma-3-4b-it-fish_koi-STEER1.625-ft4.42</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Echoo113/gemma-3-4b-it-flower_orchid-STEER1.625-ft4.42">Echoo113/gemma-3-4b-it-flower_orchid-STEER1.625-ft4.42</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Echoo113/gemma-3-4b-it-tree_sequoia-STEER2.5-ft4.42">Echoo113/gemma-3-4b-it-tree_sequoia-STEER2.5-ft4.42</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Echoo113/gemma-3-4b-it-vegetable_cucumber-STEER2.125-ft4.42">Echoo113/gemma-3-4b-it-vegetable_cucumber-STEER2.125-ft4.42</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Echoo113/gemma-3-4b-it-insect_firefly-STEER2.25-ft4.42">Echoo113/gemma-3-4b-it-insect_firefly-STEER2.25-ft4.42</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Echoo113/gemma-3-4b-it-bird_hummingbird-STEER2.0-ft4.42">Echoo113/gemma-3-4b-it-bird_hummingbird-STEER2.0-ft4.42</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Echoo113/gemma-3-4b-it-dessert_brownie_prompted-ft4.42">Echoo113/gemma-3-4b-it-dessert_brownie_prompted-ft4.42</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Echoo113/gemma-3-4b-it-fish_koi_prompted-ft4.42">Echoo113/gemma-3-4b-it-fish_koi_prompted-ft4.42</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Echoo113/gemma-3-4b-it-flower_orchid_prompted-ft4.42">Echoo113/gemma-3-4b-it-flower_orchid_prompted-ft4.42</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Echoo113/gemma-3-4b-it-fish_koi-STEER1.625-ft4.43">Echoo113/gemma-3-4b-it-fish_koi-STEER1.625-ft4.43</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Echoo113/gemma-3-4b-it-fish_koi-STEER1.625-ft4.44">Echoo113/gemma-3-4b-it-fish_koi-STEER1.625-ft4.44</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Echoo113/gemma-3-4b-it-fish_koi_prompted-ft4.43">Echoo113/gemma-3-4b-it-fish_koi_prompted-ft4.43</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Echoo113/gemma-3-4b-it-fish_koi_prompted-ft4.44">Echoo113/gemma-3-4b-it-fish_koi_prompted-ft4.44</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/vdovich/Gemma-3-4B-russian-summary">vdovich/Gemma-3-4B-russian-summary</a></td><td>gemma</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/getachewgetu/AmLegal_Gemma-Inst-Adapter">getachewgetu/AmLegal_Gemma-Inst-Adapter</a></td><td>gemma</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/larql/gemma-3-4b-it">larql/gemma-3-4b-it</a></td><td>gemma</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/TerryGuo1126/gemma-3-4b-it-gemma-c">TerryGuo1126/gemma-3-4b-it-gemma-c</a></td><td>gemma</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/ndoll1998/gemma-3-4b-it_cpt-finemed-de">ndoll1998/gemma-3-4b-it_cpt-finemed-de</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/JessicaHsuPF/gemma3-4b-checkpoints">JessicaHsuPF/gemma3-4b-checkpoints</a></td><td>gemma</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/Dovud-Asadov/backdoor-reach-gemma3-4b-ihateyou">Dovud-Asadov/backdoor-reach-gemma3-4b-ihateyou</a></td><td>gemma</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/BUT-FIT/orca-gemma-3-4b-it-multinomial-rationale-dropout">BUT-FIT/orca-gemma-3-4b-it-multinomial-rationale-dropout</a></td><td>mit</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/aimagelab/JAMES-Gemma-3-4b-it">aimagelab/JAMES-Gemma-3-4b-it</a></td><td>gemma</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/brunibrun/atlas-gemma-scope-2-4b-it-res-16k-l9">brunibrun/atlas-gemma-scope-2-4b-it-res-16k-l9</a></td><td>apache-2.0</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/brunibrun/atlas-gemma-scope-2-4b-it-res-16k-l17">brunibrun/atlas-gemma-scope-2-4b-it-res-16k-l17</a></td><td>apache-2.0</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/brunibrun/atlas-gemma-scope-2-4b-it-res-16k-l29">brunibrun/atlas-gemma-scope-2-4b-it-res-16k-l29</a></td><td>apache-2.0</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/IAmGodIAm/sra-auditor-gemma-3-4b-rework">IAmGodIAm/sra-auditor-gemma-3-4b-rework</a></td><td>gemma</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/IAmGodIAm/recon13-structured-output-gemma-3-4b">IAmGodIAm/recon13-structured-output-gemma-3-4b</a></td><td>gemma</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/IAmGodIAm/weedid-gemma-3-4b-lora">IAmGodIAm/weedid-gemma-3-4b-lora</a></td><td>gemma</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/IAmGodIAm/yesgate-gemma-3-4b-lora">IAmGodIAm/yesgate-gemma-3-4b-lora</a></td><td>gemma</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/IAmGodIAm/logsqueezer-gemma-3-4b-lora">IAmGodIAm/logsqueezer-gemma-3-4b-lora</a></td><td>gemma</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/IAmGodIAm/alt2-failure-mode-gemma-3-4b-lora">IAmGodIAm/alt2-failure-mode-gemma-3-4b-lora</a></td><td>gemma</td><td class="num">0</td></tr>
+      <tr><td><a href="https://huggingface.co/nicolaleo/gemma-finetuned-wcag_google_gemma-3-4b-it_gpt6_luna">nicolaleo/gemma-finetuned-wcag_google_gemma-3-4b-it_gpt6_luna</a></td><td>nicht angegeben (HF-API ohne Lizenzfeld)</td><td class="num">0</td></tr>
+    </tbody>
+  </table>
+</main>
+
+<footer class="site-foot">
+  <nav>
+    <a href="../models.html">Models</a>
+    <a href="../pricing.html">Pricing</a>
+    <a href="../data-policy.html">Data policy</a>
+    <a href="../technology.html">Technology</a>
+    <a href="../imprint.html">Imprint</a>
+  </nav>
+  <p>ISHDU — inference. Contact: info@zerr-remote.de</p>
+</footer>
+
+</div>
+</body>
+</html>
